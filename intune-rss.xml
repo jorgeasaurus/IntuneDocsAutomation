@@ -6,8 +6,8 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Sun, 29 Nov 2026 05:57:47 GMT</pubDate>
-    <lastBuildDate>Sun, 29 Nov 2026 05:57:47 GMT</lastBuildDate>
+    <pubDate>Sun, 29 Nov 2026 12:02:22 GMT</pubDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:02:22 GMT</lastBuildDate>
     <item>
       <title>Wrap iOS Apps With the Intune App Wrapping Tool - Microsoft Intune</title>
       <description>Learn how to wrap your iOS apps without changing the code of the app itself. Prepare the apps so you can apply mobile app management policies.</description>
@@ -15,15 +15,15 @@
       <pubDate>Thu, 26 Nov 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
-      <title>Intune operated by 21Vianet in China - Microsoft Intune</title>
-      <description>Review supported, unavailable, and planned features in Microsoft Intune operated by 21Vianet to plan device and app management in China.</description>
-      <link>https://learn.microsoft.com/en-us/intune/fundamentals/china</link>
-      <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Microsoft Intune Government Service overview - Microsoft Intune</title>
       <description>Learn more about the Intune government service offerings and features. This article is designed to serve as an overview of the Microsoft Intune offering for government community cloud (GCC) High and United States Department of Defense (DoD) environments.</description>
       <link>https://learn.microsoft.com/en-us/intune/fundamentals/government-service</link>
+      <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Intune operated by 21Vianet in China - Microsoft Intune</title>
+      <description>Review supported, unavailable, and planned features in Microsoft Intune operated by 21Vianet to plan device and app management in China.</description>
+      <link>https://learn.microsoft.com/en-us/intune/fundamentals/china</link>
       <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
     </item>
     <item>
@@ -171,15 +171,15 @@
       <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
-      <title>App Protection Policy Settings for Windows - Microsoft Intune</title>
-      <description>This article describes the app protection policy (APP) settings for MAM on Windows.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-windows</link>
-      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Manage AOSP Referenced Apps in Microsoft Intune - Microsoft Intune</title>
       <description>Add AOSP referenced apps by package name in Microsoft Intune. Assign Required or Uninstall intent to unhide or hide device-resident apps.</description>
       <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/manage-referenced-apps-aosp</link>
+      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>App Protection Policy Settings for Windows - Microsoft Intune</title>
+      <description>This article describes the app protection policy (APP) settings for MAM on Windows.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-windows</link>
       <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
@@ -261,6 +261,12 @@
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
+      <title>End-to-end guide to get started with Windows Server Insider preview - Microsoft Intune</title>
+      <description>Plan a nonproduction Windows Server management pilot with Microsoft Intune, including enrollment, configuration, compliance, apps, updates, and verification.</description>
+      <link>https://learn.microsoft.com/en-us/intune/solutions/end-to-end-guides/windows-server-endpoints-get-started</link>
+      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Manage firewall settings with endpoint security policies in Microsoft Intune - Microsoft Intune</title>
       <description>Configure and deploy policies for devices you manage with endpoint security firewall policy in Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/firewall</link>
@@ -279,15 +285,15 @@
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
-      <title>End-to-end guide to get started with Windows Server Insider preview - Microsoft Intune</title>
-      <description>Plan a nonproduction Windows Server management pilot with Microsoft Intune, including enrollment, configuration, compliance, apps, updates, and verification.</description>
-      <link>https://learn.microsoft.com/en-us/intune/solutions/end-to-end-guides/windows-server-endpoints-get-started</link>
-      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Create device platform restrictions - Microsoft Intune</title>
       <description>Restrict personally owned devices, and specific device platforms and OS versions from enrolling in Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/create-platform-restrictions</link>
+      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Audit CIS Benchmarks with Microsoft Intune - Microsoft Intune</title>
+      <description>Create a CIS audit profile in Microsoft Intune, assign it to Windows devices, review per-setting results, and export audit findings.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/cis-audit-baseline</link>
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
@@ -297,21 +303,15 @@
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
-      <title>Manage antivirus settings with endpoint security policies in Microsoft Intune - Microsoft Intune</title>
-      <description>Configure and deploy policies and use reports for devices you manage with endpoint security antivirus policy in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/antivirus</link>
-      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Deployment guide for Windows device management - Microsoft Intune</title>
       <description>Use our platform deployment guide to set up Windows device management in Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-windows</link>
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
-      <title>Audit CIS Benchmarks with Microsoft Intune - Microsoft Intune</title>
-      <description>Create a CIS audit profile in Microsoft Intune, assign it to Windows devices, review per-setting results, and export audit findings.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/cis-audit-baseline</link>
+      <title>Manage antivirus settings with endpoint security policies in Microsoft Intune - Microsoft Intune</title>
+      <description>Configure and deploy policies and use reports for devices you manage with endpoint security antivirus policy in Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/antivirus</link>
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
@@ -393,15 +393,15 @@
       <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
     </item>
     <item>
-      <title>Set up Enrollment for macOS Devices - Microsoft Intune</title>
-      <description>Set up macOS enrollment in Intune for personal and company-owned Macs. Explore BYOD, automated enrollment, DEM, and direct enrollment methods.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/methods-macos</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
       <title>iOS/iPadOS Direct Enrollment - Apple Configurator-Setup Assistant - Microsoft Intune</title>
       <description>Enroll iOS/iPadOS devices in Microsoft Intune with Apple Configurator. Learn how to set up Setup Assistant or direct enrollment for corporate-owned devices.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-configurator-ios</link>
+      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Set up Enrollment for macOS Devices - Microsoft Intune</title>
+      <description>Set up macOS enrollment in Intune for personal and company-owned Macs. Explore BYOD, automated enrollment, DEM, and direct enrollment methods.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/methods-macos</link>
       <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
     </item>
     <item>
@@ -543,6 +543,12 @@
       <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
     </item>
     <item>
+      <title>Grant Android app permissions by using Android Enterprise OEMConfig - Microsoft Intune</title>
+      <description>Use Android Enterprise OEMConfig in Microsoft Intune to grant required permissions to Managed Home Screen and to the Intune app for Local Actions scenarios on supported Android devices.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-managed-home-screen-permissions-android</link>
+      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Network access control integration with Microsoft Intune - Microsoft Intune</title>
       <description>Network access control (NAC) solutions check enrollment and compliance for devices with Intune. NAC includes certain behaviors and works with Conditional Access. See the steps to get onboarded, and get a list of partner solutions.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/integrate-network-access-control</link>
@@ -567,15 +573,15 @@
       <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
     </item>
     <item>
-      <title>Configure a VPN or Per-App VPN for Android Enterprise Devices in Microsoft Intune - Microsoft Intune</title>
-      <description>Use an app configuration policy to add or create a VPN or per-app VPN profile for Android Enterprise devices in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-vpn-android</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Configure 802.1x wired network settings for Apple and Windows devices in Microsoft Intune - Microsoft Intune</title>
       <description>Create or add a wired network device configuration profile or policy using the IEEE 802.1X standard for macOS, iOS/iPadOS, Windows 10, and Windows 11 devices and computers. See the different settings, add certificates, choose an EAP type, and select an authentication method in Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wired-networks</link>
+      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Configure a VPN or Per-App VPN for Android Enterprise Devices in Microsoft Intune - Microsoft Intune</title>
+      <description>Use an app configuration policy to add or create a VPN or per-app VPN profile for Android Enterprise devices in Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-vpn-android</link>
       <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
     </item>
     <item>
@@ -594,12 +600,6 @@
       <title>Custom per-app VPN profile for Android DA in Microsoft Intune - Microsoft Intune</title>
       <description>Use a custom profile for per-app VPN profiles on Android device administrator with the Pulse Secure or Citrix VPN connection types in Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-per-app-vpn-android</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Grant Android app permissions by using Android Enterprise OEMConfig - Microsoft Intune</title>
-      <description>Use Android Enterprise OEMConfig in Microsoft Intune to grant required permissions to Managed Home Screen and to the Intune app for Local Actions scenarios on supported Android devices.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-managed-home-screen-permissions-android</link>
       <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
     </item>
     <item>
