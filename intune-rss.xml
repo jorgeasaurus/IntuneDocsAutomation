@@ -6,8 +6,38 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Mon, 30 Nov 2026 17:02:24 GMT</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 17:02:24 GMT</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 23:35:28 GMT</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:35:28 GMT</lastBuildDate>
+    <item>
+      <title>Add App Configuration Policies for Managed iOS/iPadOS Devices - Microsoft Intune</title>
+      <description>Configure managed iOS/iPadOS apps with Intune app configuration policies. Learn how to use the configuration designer or XML data to customize app behavior.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-ios</link>
+      <pubDate>Mon, 30 Nov 2026 18:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Create and Deploy App Protection Policies - Microsoft Intune</title>
+      <description>Create and assign Microsoft Intune app protection policies for iOS/iPadOS and Android apps. Learn how to secure work data on managed and unmanaged devices.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/create-policy</link>
+      <pubDate>Mon, 30 Nov 2026 18:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Data Protection Framework Using App Protection Policies - Microsoft Intune</title>
+      <description>Learn how app protection policies ensure an organization's data remains safe or contained in a managed app, regardless of whether the device is enrolled.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/data-protection-framework</link>
+      <pubDate>Mon, 30 Nov 2026 18:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Wipe Only Corporate Data From Apps - Microsoft Intune</title>
+      <description>Selectively wipe corporate data from Intune-managed apps while keeping personal data intact. Learn how to create, monitor, and delete wipe requests in Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/wipe-corporate-data</link>
+      <pubDate>Mon, 30 Nov 2026 18:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Mobile Application Management for Unenrolled Devices in Microsoft Intune - Microsoft Intune</title>
+      <description>Use mobile application management without enrollment to deploy apps, and protect organization data within the apps.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/mam-without-enrollment</link>
+      <pubDate>Mon, 30 Nov 2026 18:35:00 GMT</pubDate>
+    </item>
     <item>
       <title>Wrap iOS Apps With the Intune App Wrapping Tool - Microsoft Intune</title>
       <description>Learn how to wrap your iOS apps without changing the code of the app itself. Prepare the apps so you can apply mobile app management policies.</description>
@@ -576,36 +606,6 @@
       <title>Configure 802.1x wired network settings for Apple and Windows devices in Microsoft Intune - Microsoft Intune</title>
       <description>Create or add a wired network device configuration profile or policy using the IEEE 802.1X standard for macOS, iOS/iPadOS, Windows 10, and Windows 11 devices and computers. See the different settings, add certificates, choose an EAP type, and select an authentication method in Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wired-networks</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tutorial - Protect Exchange Online email on managed iOS devices - Microsoft Intune</title>
-      <description>Secure Exchange Online email on iOS devices by using Microsoft Intune compliance policies and Microsoft Entra Conditional Access to require managed devices and the Outlook app.</description>
-      <link>https://learn.microsoft.com/en-us/intune/solutions/tutorials/protect-email-enrolled-devices</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Create an Email Device Profile for iOS/iPadOS Devices - Microsoft Intune</title>
-      <description>Learn how to create an email device profile in Microsoft Intune for iOS/iPadOS devices. Configure email settings to help users securely access organization email.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/quickstart-email-profile</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Custom per-app VPN profile for Android DA in Microsoft Intune - Microsoft Intune</title>
-      <description>Use a custom profile for per-app VPN profiles on Android device administrator with the Pulse Secure or Citrix VPN connection types in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-per-app-vpn-android</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Grant Android app permissions by using Android Enterprise OEMConfig - Microsoft Intune</title>
-      <description>Use Android Enterprise OEMConfig in Microsoft Intune to grant required permissions to Managed Home Screen and to the Intune app for Local Actions scenarios on supported Android devices.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-managed-home-screen-permissions-android</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Network endpoints for Microsoft Intune - Microsoft Intune</title>
-      <description>Review endpoints for Intune. This page lists IP addresses and port settings needed for proxy settings in your Intune deployments.</description>
-      <link>https://learn.microsoft.com/en-us/intune/fundamentals/endpoints</link>
       <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
     </item>
   </channel>
