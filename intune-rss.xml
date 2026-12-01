@@ -6,8 +6,14 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Mon, 30 Nov 2026 23:35:28 GMT</pubDate>
-    <lastBuildDate>Mon, 30 Nov 2026 23:35:28 GMT</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 06:03:37 GMT</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:03:37 GMT</lastBuildDate>
+    <item>
+      <title>Vulnerability Remediation Agent Overview and Set Up - Microsoft Intune</title>
+      <description>Learn about the Vulnerability Remediation Agent in Microsoft Intune, its prerequisites, how it works, and how to set it up. The agent uses AI to identify and prioritize vulnerability remediation based on Microsoft Defender Vulnerability Management data.</description>
+      <link>https://learn.microsoft.com/en-us/intune/copilot/agents/vulnerability-remediation-agent</link>
+      <pubDate>Mon, 30 Nov 2026 23:35:00 GMT</pubDate>
+    </item>
     <item>
       <title>Add App Configuration Policies for Managed iOS/iPadOS Devices - Microsoft Intune</title>
       <description>Configure managed iOS/iPadOS apps with Intune app configuration policies. Learn how to use the configuration designer or XML data to customize app behavior.</description>
@@ -600,12 +606,6 @@
       <title>Configure a VPN or Per-App VPN for Android Enterprise Devices in Microsoft Intune - Microsoft Intune</title>
       <description>Use an app configuration policy to add or create a VPN or per-app VPN profile for Android Enterprise devices in Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-vpn-android</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Configure 802.1x wired network settings for Apple and Windows devices in Microsoft Intune - Microsoft Intune</title>
-      <description>Create or add a wired network device configuration profile or policy using the IEEE 802.1X standard for macOS, iOS/iPadOS, Windows 10, and Windows 11 devices and computers. See the different settings, add certificates, choose an EAP type, and select an authentication method in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wired-networks</link>
       <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
     </item>
   </channel>
