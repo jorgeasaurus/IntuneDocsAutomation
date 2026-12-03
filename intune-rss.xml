@@ -6,8 +6,68 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Wed, 02 Dec 2026 17:24:39 GMT</pubDate>
-    <lastBuildDate>Wed, 02 Dec 2026 17:24:39 GMT</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 23:52:11 GMT</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:52:11 GMT</lastBuildDate>
+    <item>
+      <title>Configure macOS Enterprise SSO App Extension with MDMs - Microsoft Intune</title>
+      <description>Learn more about the Microsoft Enterprise single sign-on app extension plug-in. Add or create an macOS device profile using the SSO app.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-enterprise-sso-plugin-macos</link>
+      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Using Azure Virtual Desktop Multi-session with Microsoft Intune - Microsoft Intune</title>
+      <description>Secure Azure Virtual Desktop multi-session VMs with Intune compliance and Conditional Access policies. Learn which settings are supported and how to apply them.</description>
+      <link>https://learn.microsoft.com/en-us/intune/solutions/azure-virtual-desktop-multi-session</link>
+      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Create Trusted Certificate Profiles in Microsoft Intune - Microsoft Intune</title>
+      <description>Create and deploy trusted certificate profiles to deploy a trusted root certificate to managed devices in Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-configuration/certificates/trusted-root-profiles</link>
+      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Configure Device Configuration Profiles in Microsoft Intune - Microsoft Intune</title>
+      <description>Add or configure a device configuration profile in Microsoft Intune. Learn more about applicability rules, and the policy refresh cycle times.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-configuration/create-device-profile</link>
+      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Create a Wi-Fi Profile for Devices in Microsoft Intune - Microsoft Intune</title>
+      <description>See the steps to create a Wi-Fi device configuration profile in Microsoft Intune. Create profiles and use these profiles.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wifi</link>
+      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Join Your Cloud-native Endpoints to Microsoft Entra - Microsoft Intune</title>
+      <description>When your endpoints are joined to Microsoft Entra, you can use Windows Autopilot to get devices ready for use. Learn about the benefits to admins and end-users.</description>
+      <link>https://learn.microsoft.com/en-us/intune/solutions/cloud-native-endpoints/entra-join-types</link>
+      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add Custom Settings for Windows Devices in Microsoft Intune - Microsoft Intune</title>
+      <description>Add or create a custom profile to use the OMA-URI settings for devices that run Windows 10 or Windows 11 in Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-custom-settings-windows</link>
+      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Using Windows Virtual Machines with Microsoft Intune - Microsoft Intune</title>
+      <description>This article describes the general guidelines for using Windows virtual machines with Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/solutions/windows-virtual-machines</link>
+      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Set up Microsoft Entra ID - Microsoft Intune</title>
+      <description>Prepare Microsoft Entra ID for your education environment. Learn how to provision users, apply group-based licensing, and customize school branding for Autopilot.</description>
+      <link>https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/setup-entra-id</link>
+      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Configure Applications with Microsoft Intune - Microsoft Intune</title>
+      <description>In this tutorial, learn how to configure applications with Microsoft Intune in preparation for device deployment.</description>
+      <link>https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/configure-apps</link>
+      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
     <item>
       <title>Manage Apple Volume-Purchased Apps - Microsoft Intune</title>
       <description>Learn how to sync apps you bought in volume through Apple Business Manager with Microsoft Intune. Then manage and track these apps on iOS/iPadOS and macOS devices.</description>
@@ -547,66 +607,6 @@
       <description>Fixes the 0x87D13BA2 error when you deploy a macOS LOB app that contains multiple components in Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/troubleshoot/mem/intune/app-management/error-0x87d13ba2-deploy-macos-lob-app</link>
       <pubDate>Mon, 16 Nov 2026 22:04:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tips for assigning device password settings to Android Enterprise fully managed devices in Intune - Intune</title>
-      <description>Describes different behavior when a device restrictions profile that includes password settings is assigned to Android Enterprise fully managed devices before and after enrollment.</description>
-      <link>https://learn.microsoft.com/en-us/troubleshoot/mem/intune/device-configuration/assign-password-setting-android-fully-managed</link>
-      <pubDate>Mon, 16 Nov 2026 22:04:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Sysprep will not run correctly on a Windows 10 device that has been MDM enrolled - Intune</title>
-      <description>Provides tips for troubleshooting when Sysprep will not run correctly on a Windows 10 device that has been enrolled in mobile device management.</description>
-      <link>https://learn.microsoft.com/en-us/troubleshoot/mem/intune/device-enrollment/troubleshoot-sysprep-windows-10-device-enrolled-mdm</link>
-      <pubDate>Mon, 16 Nov 2026 22:04:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Support Tip - Understanding the flow behind deployment, delivery, and processing of a Win32 application through Intune - Intune</title>
-      <description>This article highlights and explains the flow that is associated with a Win32 app during its deployment, delivery, and processing through Intune.</description>
-      <link>https://learn.microsoft.com/en-us/troubleshoot/mem/intune/app-management/develop-deliver-working-win32-app-via-intune</link>
-      <pubDate>Mon, 16 Nov 2026 22:04:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Use OEMConfig on Android Enterprise devices in Microsoft Intune - Microsoft Intune</title>
-      <description>Use Microsoft Intune to manage and use devices running Android Enterprise with OEMConfig. See all the steps, including an overview, see the prerequisites, create the configuration profile in Intune, and see a list of supported OEMConfig apps.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-oemconfig-android</link>
-      <pubDate>Mon, 16 Nov 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Supported Microsoft Intune Apps - Microsoft Intune</title>
-      <description>This article provides lists of support partner and Microsoft apps that are commonly used with Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/ref-protected-apps</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Create and assign device categories in Microsoft Intune - Microsoft Intune</title>
-      <description>Create device categories in Microsoft Intune, use them to populate dynamic Microsoft Entra security groups, and assign a category to a device.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-management/create-device-categories</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Create a Wi-Fi profile for devices in Microsoft Intune - Microsoft Intune</title>
-      <description>See the steps to create a Wi-Fi device configuration profile in Microsoft Intune. Create profiles for Android device administrator, Android Enterprise, Android kiosk, iOS, iPadOS, macOS, Windows 10/11, and Windows Holographic for Business. Use these profiles to create a WiFi connection to use certificates, choose an EAP type, select an authentication method, enable a proxy, and more.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wifi</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Configure Wi-Fi Settings for Apple Devices in Intune - Microsoft Intune</title>
-      <description>Add or create a Wi-Fi configuration profile on iOS/iPadOS and macOS devices using Wi-Fi configuration settings in Microsoft Intune. Configure the connection details, authentication methods, SSIDs, security types, and proxy settings.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-wifi-settings-apple</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Configure VPN settings for Apple devices in Microsoft Intune - Microsoft Intune</title>
-      <description>Add or create a VPN configuration profile on iOS/iPadOS and macOS devices using virtual private network (VPN) configuration settings in Microsoft Intune. Configure the connection details, authentication methods, split tunneling, custom VPN settings with the identifier, key and value pairs, per-app VPN settings that include Safari URLs, and on-demand VPNs with SSIDs or DNS search domains, proxy settings to include a configuration script, IP or FQDN address, and TCP port.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-vpn-settings-apple</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add VPN settings to devices in Microsoft Intune - Microsoft Intune</title>
-      <description>On Android device administrator, Android Enterprise, iOS, iPadOS, macOS, and Windows devices, use built-in settings to create virtual private network (VPN) connections in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-vpn</link>
-      <pubDate>Sun, 15 Nov 2026 23:38:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
