@@ -6,8 +6,38 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Thu, 03 Dec 2026 05:31:44 GMT</pubDate>
-    <lastBuildDate>Thu, 03 Dec 2026 05:31:44 GMT</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 12:03:23 GMT</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:03:23 GMT</lastBuildDate>
+    <item>
+      <title>Install the Certificate Connector for Microsoft Intune - Microsoft Intune</title>
+      <description>Learn how to install and configure the unified Certificate Connector for Microsoft Intune, which supports SCEP, PKCS, imported PKCS, and certificate revocation.</description>
+      <link>https://learn.microsoft.com/en-us/intune/fundamentals/certificates/connector/setup-connector</link>
+      <pubDate>Thu, 03 Dec 2026 08:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Prerequisites for the Certificate Connector for Microsoft Intune - Microsoft Intune</title>
+      <description>Review the software and network prerequisites for use of the Certificate Connector for Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/fundamentals/certificates/connector/prerequisites</link>
+      <pubDate>Thu, 03 Dec 2026 08:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Deployment Guide to Manage macOS Devices in Microsoft Intune - Microsoft Intune</title>
+      <description>Deploy and manage macOS devices with Microsoft Intune. Follow recommended steps for enrollment, compliance, endpoint security, and app deployment.</description>
+      <link>https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-macos</link>
+      <pubDate>Thu, 03 Dec 2026 08:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Deployment Guide to Manage iOS/iPadOS Devices in Microsoft Intune - Microsoft Intune</title>
+      <description>Manage iOS/iPadOS devices in Microsoft Intune with this deployment guide. Set up enrollment, compliance, security, and apps.</description>
+      <link>https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-ios-ipados</link>
+      <pubDate>Thu, 03 Dec 2026 08:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Assign Microsoft Intune Licenses - Microsoft Intune</title>
+      <description>Assign Intune licenses with the Microsoft 365 admin center or School Data Sync for Intune for Education. Discover how user and device licenses affect service access.</description>
+      <link>https://learn.microsoft.com/en-us/intune/fundamentals/assign-licenses</link>
+      <pubDate>Thu, 03 Dec 2026 08:34:00 GMT</pubDate>
+    </item>
     <item>
       <title>Configure macOS Enterprise SSO App Extension with MDMs - Microsoft Intune</title>
       <description>Learn more about the Microsoft Enterprise single sign-on app extension plug-in. Add or create an macOS device profile using the SSO app.</description>
@@ -577,36 +607,6 @@
       <description>Require Google Workspace authentication on supported corporate-owned and personally owned Android Enterprise devices with Microsoft Intune policies.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/require-google-workspace-authentication-android</link>
       <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Troubleshoot the Enrollment Status Page (ESP) - Intune</title>
-      <description>General troubleshooting guide for the Enrollment Status Page (ESP) for Windows Autopilot or OOBE for Microsoft Entra join.</description>
-      <link>https://learn.microsoft.com/en-us/troubleshoot/mem/intune/device-enrollment/understand-troubleshoot-esp</link>
-      <pubDate>Mon, 16 Nov 2026 22:04:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Deploy OMA-URIs to target a CSP through Intune, and a comparison to on-premises - Intune</title>
-      <description>This article describes the significance of CSPs, Open Mobile Alliance – Uniform Resources (OMA-URIs), and how custom mobile device management (MDM) policies are delivered to a Windows 10-based device with Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/troubleshoot/mem/intune/device-configuration/deploy-oma-uris-to-target-csp-via-intune</link>
-      <pubDate>Mon, 16 Nov 2026 22:04:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>How to configure Android enterprise devices in Microsoft Intune - Intune</title>
-      <description>This guide describes how to configure Android enterprise devices in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/troubleshoot/mem/intune/device-enrollment/configure-android-enterprise-devices-intune</link>
-      <pubDate>Mon, 16 Nov 2026 22:04:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Troubleshoot Microsoft Entra device registration and Windows Autopilot - Intune</title>
-      <description>Provides tips for troubleshooting Microsoft Entra device registration and Windows Autopilot.</description>
-      <link>https://learn.microsoft.com/en-us/troubleshoot/mem/intune/device-enrollment/azure-ad-device-registration-autopilot</link>
-      <pubDate>Mon, 16 Nov 2026 22:04:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Error 0x87D13BA2 deploying a macOS LOB app in Intune - Intune</title>
-      <description>Fixes the 0x87D13BA2 error when you deploy a macOS LOB app that contains multiple components in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/troubleshoot/mem/intune/app-management/error-0x87d13ba2-deploy-macos-lob-app</link>
-      <pubDate>Mon, 16 Nov 2026 22:04:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
