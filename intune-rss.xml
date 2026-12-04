@@ -6,8 +6,26 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Thu, 03 Dec 2026 17:49:44 GMT</pubDate>
-    <lastBuildDate>Thu, 03 Dec 2026 17:49:44 GMT</lastBuildDate>
+    <pubDate>Thu, 03 Dec 2026 23:40:49 GMT</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:40:49 GMT</lastBuildDate>
+    <item>
+      <title>Configure the Microsoft Managed Home Screen App - Microsoft Intune</title>
+      <description>Learn how to configure the Microsoft Managed Home Screen app.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-home-screen</link>
+      <pubDate>Thu, 03 Dec 2026 23:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Use Security Technical Implementation Guide audit baselines to assess Windows device compliance in Microsoft Intune - Microsoft Intune</title>
+      <description>Learn how to use the Security Technical Implementation Guide security baseline in Microsoft Intune to assess Windows device compliance against Security Technical Implementation Guide recommendations for Department of Defense organizations.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/stig-audit-baseline</link>
+      <pubDate>Thu, 03 Dec 2026 23:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Audit CIS Benchmarks with Microsoft Intune - Microsoft Intune</title>
+      <description>Create a CIS audit profile in Microsoft Intune, assign it to Windows devices, review per-setting results, and export audit findings.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/cis-audit-baseline</link>
+      <pubDate>Thu, 03 Dec 2026 23:33:00 GMT</pubDate>
+    </item>
     <item>
       <title>Install the Certificate Connector for Microsoft Intune - Microsoft Intune</title>
       <description>Learn how to install and configure the unified Certificate Connector for Microsoft Intune, which supports SCEP, PKCS, imported PKCS, and certificate revocation.</description>
@@ -453,12 +471,6 @@
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
-      <title>Audit CIS Benchmarks with Microsoft Intune - Microsoft Intune</title>
-      <description>Create a CIS audit profile in Microsoft Intune, assign it to Windows devices, review per-setting results, and export audit findings.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/cis-audit-baseline</link>
-      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Endpoint security in Microsoft Intune - Microsoft Intune</title>
       <description>Learn how to manage endpoint security in Microsoft Intune. Configure security policies, deploy baselines, and integrate with Defender for Endpoint to protect devices.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/endpoint-security-policies</link>
@@ -594,18 +606,6 @@
       <title>Android settings catalog in Microsoft Intune - Microsoft Intune</title>
       <description>Review Android settings available in the Microsoft Intune settings catalog, including supported enrollment types, values, defaults, and requirements.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/ref-android-settings</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Common tasks and features in the settings catalog - Microsoft Intune</title>
-      <description>Use the settings catalog in Microsoft Intune to configure common features. You can create a Universal Print policy, configure Microsoft Edge and Google Chrome web browsers, and use built in settings instead of plist files for macOS devices.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/common-tasks</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Google Workspace Sign-in with Microsoft Intune - Microsoft Intune</title>
-      <description>Require Google Workspace authentication on supported corporate-owned and personally owned Android Enterprise devices with Microsoft Intune policies.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/require-google-workspace-authentication-android</link>
       <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
     </item>
   </channel>
