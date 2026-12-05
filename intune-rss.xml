@@ -6,13 +6,43 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Fri, 04 Dec 2026 17:37:58 GMT</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 17:37:58 GMT</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 23:38:13 GMT</pubDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:38:13 GMT</lastBuildDate>
+    <item>
+      <title>Change a device's primary user in Microsoft Intune - Microsoft Intune</title>
+      <description>Change or reassign the primary user (device affinity) of a managed device in the Microsoft Intune admin center, and learn how the primary user is assigned.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-management/inventory-and-status/find-primary-user</link>
+      <pubDate>Fri, 04 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Using Azure Virtual Desktop single-session with Microsoft Intune - Microsoft Intune</title>
+      <description>Guidelines for using Azure Virtual Desktop single-session with Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/solutions/azure-virtual-desktop</link>
+      <pubDate>Fri, 04 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Intune Reports - Microsoft Intune</title>
+      <description>Intune provides specific report types with focused views that contain consistent and timely data.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-management/reports/overview</link>
+      <pubDate>Fri, 04 Dec 2026 18:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>See device configuration policies with Microsoft Intune - Microsoft Intune</title>
+      <description>See and manage the device configuration policy details in Microsoft Intune. Look at a graphical chart of the number of devices assigned to a policy, and see which devices have policies assigned or deployed. Can also troubleshoot policies that have conflict settings.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-configuration/monitor-device-profile</link>
+      <pubDate>Fri, 04 Dec 2026 18:33:00 GMT</pubDate>
+    </item>
     <item>
       <title>Learn about using Intune to manage Microsoft Defender settings on devices that aren't enrolled with Intune - Microsoft Intune</title>
       <description>Learn how to use Intune policy to manage Microsoft Defender security settings on devices that aren't enrolled with Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/security-settings-management</link>
       <pubDate>Fri, 04 Dec 2026 08:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Device restriction settings for Android in Microsoft Intune - Microsoft Intune</title>
+      <description>On Android Enterprise or Android for Work devices owned by your organization, you can restrict settings on the device using Microsoft Intune. Allow copy and paste, notifications, app permissions, data sharing, password length, sign in failures, use fingerprint to unlock, reuse passwords, and enable bluetooth sharing of work contacts. Configure devices as a dedicated device kiosk to run one app, or multiple apps.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-android-enterprise</link>
+      <pubDate>Thu, 03 Dec 2026 23:33:00 GMT</pubDate>
     </item>
     <item>
       <title>Configure the Microsoft Managed Home Screen App - Microsoft Intune</title>
@@ -555,12 +585,6 @@
       <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
     </item>
     <item>
-      <title>Device restriction settings for Android in Microsoft Intune - Microsoft Intune</title>
-      <description>On Android Enterprise or Android for Work devices owned by your organization, you can restrict settings on the device using Microsoft Intune. Allow copy and paste, notifications, app permissions, data sharing, password length, sign in failures, use fingerprint to unlock, reuse passwords, and enable bluetooth sharing of work contacts. Configure devices as a dedicated device kiosk to run one app, or multiple apps.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-android-enterprise</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Bulk Enrollment for Windows Devices - Microsoft Intune</title>
       <description>Windows bulk enrollment lets you join corporate devices to Microsoft Entra ID and Intune at scale. Create a provisioning package and start enrolling.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/windows/create-bulk-package</link>
@@ -582,30 +606,6 @@
       <title>Set up enrollment for Android Enterprise fully managed devices - Microsoft Intune</title>
       <description>Set up enrollment in Intune for devices using the Android Enterprise fully managed device management solution.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-fully-managed</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Import Custom and Third-party Partner ADMX Templates in Microsoft Intune - Microsoft Intune</title>
-      <description>You can add, upload, or import custom and third-party partner ADMX and ADML files in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/import-custom-admx-templates</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Shared or Multi-user Windows Device Settings in Microsoft Intune - Microsoft Intune</title>
-      <description>Add and use Windows 10/11 and Windows Holographic for Business devices that are shared, or used by multiple users in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-shared-device</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Set up Android Enterprise work profile for corporate owned devices - Microsoft Intune</title>
-      <description>Set up Android Enterprise work profile for corporate-owned devices enrolling in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-corporate-work-profile</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>See device configuration policies with Microsoft Intune - Microsoft Intune</title>
-      <description>See and manage the device configuration policy details in Microsoft Intune. Look at a graphical chart of the number of devices assigned to a policy, and see which devices have policies assigned or deployed. Can also troubleshoot policies that have conflict settings.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/monitor-device-profile</link>
       <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
     </item>
   </channel>
