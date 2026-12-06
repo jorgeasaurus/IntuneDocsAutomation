@@ -6,8 +6,8 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Sun, 06 Dec 2026 06:02:08 GMT</pubDate>
-    <lastBuildDate>Sun, 06 Dec 2026 06:02:08 GMT</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 11:52:08 GMT</pubDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:52:08 GMT</lastBuildDate>
     <item>
       <title>Change a device's primary user in Microsoft Intune - Microsoft Intune</title>
       <description>Change or reassign the primary user (device affinity) of a managed device in the Microsoft Intune admin center, and learn how the primary user is assigned.</description>
@@ -57,15 +57,15 @@
       <pubDate>Thu, 03 Dec 2026 23:33:00 GMT</pubDate>
     </item>
     <item>
-      <title>Use Security Technical Implementation Guide audit baselines to assess Windows device compliance in Microsoft Intune - Microsoft Intune</title>
-      <description>Learn how to use the Security Technical Implementation Guide security baseline in Microsoft Intune to assess Windows device compliance against Security Technical Implementation Guide recommendations for Department of Defense organizations.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/stig-audit-baseline</link>
-      <pubDate>Thu, 03 Dec 2026 23:33:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Audit CIS Benchmarks with Microsoft Intune - Microsoft Intune</title>
       <description>Create a CIS audit profile in Microsoft Intune, assign it to Windows devices, review per-setting results, and export audit findings.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/cis-audit-baseline</link>
+      <pubDate>Thu, 03 Dec 2026 23:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Use Security Technical Implementation Guide audit baselines to assess Windows device compliance in Microsoft Intune - Microsoft Intune</title>
+      <description>Learn how to use the Security Technical Implementation Guide security baseline in Microsoft Intune to assess Windows device compliance against Security Technical Implementation Guide recommendations for Department of Defense organizations.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/stig-audit-baseline</link>
       <pubDate>Thu, 03 Dec 2026 23:33:00 GMT</pubDate>
     </item>
     <item>
@@ -243,15 +243,15 @@
       <pubDate>Thu, 26 Nov 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
-      <title>Intune operated by 21Vianet in China - Microsoft Intune</title>
-      <description>Review supported, unavailable, and planned features in Microsoft Intune operated by 21Vianet to plan device and app management in China.</description>
-      <link>https://learn.microsoft.com/en-us/intune/fundamentals/china</link>
-      <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Microsoft Intune Government Service overview - Microsoft Intune</title>
       <description>Learn more about the Intune government service offerings and features. This article is designed to serve as an overview of the Microsoft Intune offering for government community cloud (GCC) High and United States Department of Defense (DoD) environments.</description>
       <link>https://learn.microsoft.com/en-us/intune/fundamentals/government-service</link>
+      <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Intune operated by 21Vianet in China - Microsoft Intune</title>
+      <description>Review supported, unavailable, and planned features in Microsoft Intune operated by 21Vianet to plan device and app management in China.</description>
+      <link>https://learn.microsoft.com/en-us/intune/fundamentals/china</link>
       <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
     </item>
     <item>
@@ -267,15 +267,15 @@
       <pubDate>Fri, 20 Nov 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
-      <title>Overview of Windows LAPS with Microsoft Intune - Microsoft Intune</title>
-      <description>Learn how you can use Microsoft Microsoft Intune and application protection policy to manage the local administrator accounts on Windows devices.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-security/laps/overview</link>
-      <pubDate>Fri, 20 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Set up Intune Enrollment for Android Enterprise Dedicated Devices - Microsoft Intune</title>
       <description>Set up Android Enterprise dedicated devices in Microsoft Intune for kiosk-style, single-use scenarios. Learn how to create enrollment profiles and tokens.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-dedicated</link>
+      <pubDate>Fri, 20 Nov 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Overview of Windows LAPS with Microsoft Intune - Microsoft Intune</title>
+      <description>Learn how you can use Microsoft Microsoft Intune and application protection policy to manage the local administrator accounts on Windows devices.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/laps/overview</link>
       <pubDate>Fri, 20 Nov 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
@@ -357,6 +357,12 @@
       <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
+      <title>App Protection Policy Settings for Windows - Microsoft Intune</title>
+      <description>This article describes the app protection policy (APP) settings for MAM on Windows.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-windows</link>
+      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Add Web Apps to Microsoft Intune - Microsoft Intune</title>
       <description>Learn about adding web apps (client-server applications) to Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/app-management/deployment/add-web</link>
@@ -396,12 +402,6 @@
       <title>Tutorial - Configure Slack to Use Intune for EMM and App Configuration - Microsoft Intune</title>
       <description>In this tutorial you will configure Slack to use Intune for EMM and app configuration.</description>
       <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/tutorial-configure-slack</link>
-      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>App Protection Policy Settings for Windows - Microsoft Intune</title>
-      <description>This article describes the app protection policy (APP) settings for MAM on Windows.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-windows</link>
       <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
@@ -471,6 +471,12 @@
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
+      <title>End-to-end guide to get started with Windows Server Insider preview - Microsoft Intune</title>
+      <description>Plan a nonproduction Windows Server management pilot with Microsoft Intune, including enrollment, configuration, compliance, apps, updates, and verification.</description>
+      <link>https://learn.microsoft.com/en-us/intune/solutions/end-to-end-guides/windows-server-endpoints-get-started</link>
+      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Assignment filter properties and operators reference - Microsoft Intune</title>
       <description>Reference guide for device and app properties, operators, and rule syntax when creating assignment filters in Microsoft Intune. Includes examples and supported values.</description>
       <link>https://learn.microsoft.com/en-us/intune/fundamentals/filters/ref-device-properties</link>
@@ -483,21 +489,15 @@
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
-      <title>End-to-end guide to get started with Windows Server Insider preview - Microsoft Intune</title>
-      <description>Plan a nonproduction Windows Server management pilot with Microsoft Intune, including enrollment, configuration, compliance, apps, updates, and verification.</description>
-      <link>https://learn.microsoft.com/en-us/intune/solutions/end-to-end-guides/windows-server-endpoints-get-started</link>
+      <title>Data Protection for Windows MAM - Microsoft Intune</title>
+      <description>Enable protected MAM access to org data using Windows MAM.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/enable-mam-windows</link>
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
       <title>Configure security baseline policies in Microsoft Intune - Microsoft Intune</title>
       <description>Deploy security baselines that establish a default and recommended security postures on Windows devices you manage with Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/configure-baselines</link>
-      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Data Protection for Windows MAM - Microsoft Intune</title>
-      <description>Enable protected MAM access to org data using Windows MAM.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/enable-mam-windows</link>
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
@@ -591,15 +591,15 @@
       <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
     </item>
     <item>
-      <title>iOS/iPadOS Direct Enrollment - Apple Configurator-Setup Assistant - Microsoft Intune</title>
-      <description>Enroll iOS/iPadOS devices in Microsoft Intune with Apple Configurator. Learn how to set up Setup Assistant or direct enrollment for corporate-owned devices.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-configurator-ios</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Set up Enrollment for macOS Devices - Microsoft Intune</title>
       <description>Set up macOS enrollment in Intune for personal and company-owned Macs. Explore BYOD, automated enrollment, DEM, and direct enrollment methods.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/methods-macos</link>
+      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>iOS/iPadOS Direct Enrollment - Apple Configurator-Setup Assistant - Microsoft Intune</title>
+      <description>Enroll iOS/iPadOS devices in Microsoft Intune with Apple Configurator. Learn how to set up Setup Assistant or direct enrollment for corporate-owned devices.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-configurator-ios</link>
       <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
     </item>
     <item>
