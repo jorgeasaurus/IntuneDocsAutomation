@@ -6,8 +6,38 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Tue, 08 Dec 2026 06:02:43 GMT</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 06:02:43 GMT</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 12:02:41 GMT</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:02:41 GMT</lastBuildDate>
+    <item>
+      <title>Set up Web Based Device Enrollment - Microsoft Intune</title>
+      <description>Web-based device enrollment simplifies BYOD for iOS/iPadOS in Microsoft Intune. Configure JIT registration, create an enrollment profile, and onboard users.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-web-based-ios</link>
+      <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Understand Intune and Microsoft Entra Device Limit Restrictions - Microsoft Intune</title>
+      <description>Learn the differences between Intune device limit restrictions and Microsoft Entra device limit restrictions.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/limits-intune-entra</link>
+      <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Shared iPad Devices - Microsoft Intune</title>
+      <description>Shared iPad setup in Microsoft Intune gives multiple users separate partitions on one device. Learn how to configure enrollment, settings, and apps.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/shared-ipad</link>
+      <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Require Multifactor Authentication for Intune Device Enrollment - Microsoft Intune</title>
+      <description>Intune device enrollment MFA helps verify user identity before devices join your network. Set up a Conditional Access policy in the Intune admin center.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/configure-multifactor-authentication</link>
+      <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Set up Just-in-time Registration - Microsoft Intune</title>
+      <description>Set up JIT registration in Intune for devices enrolling by using a supported Apple device enrollment or user enrollment method.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-just-in-time-registration</link>
+      <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
+    </item>
     <item>
       <title>What's new in Microsoft Intune - Microsoft Intune</title>
       <description>Find out what's new in Microsoft Intune.</description>
@@ -576,36 +606,6 @@
       <title>Add Corporate Identifiers to Intune - Microsoft Intune</title>
       <description>Use corporate identifiers in Microsoft Intune to unlock full device management capabilities. Learn how to add IMEI, serial numbers, and Windows device details.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/add-corporate-identifiers</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Connect Intune account to managed Google Play account - Microsoft Intune</title>
-      <description>Learn how to connect your Intune account to your Managed Google Play account.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/android/connect-managed-google-play</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Manage Approved Apps for Windows Devices with App Control for Business Policy and Managed Installers in Microsoft Intune - Microsoft Intune</title>
-      <description>Use App Control for Business policies and a managed installer to manage which apps are approved to run on Windows devices that you manage with Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/manage-app-control</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bulk Enrollment for Windows Devices - Microsoft Intune</title>
-      <description>Windows bulk enrollment lets you join corporate devices to Microsoft Entra ID and Intune at scale. Create a provisioning package and start enrolling.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/windows/create-bulk-package</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Set up Enrollment for macOS Devices - Microsoft Intune</title>
-      <description>Set up macOS enrollment in Intune for personal and company-owned Macs. Explore BYOD, automated enrollment, DEM, and direct enrollment methods.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/methods-macos</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>iOS/iPadOS Direct Enrollment - Apple Configurator-Setup Assistant - Microsoft Intune</title>
-      <description>Enroll iOS/iPadOS devices in Microsoft Intune with Apple Configurator. Learn how to set up Setup Assistant or direct enrollment for corporate-owned devices.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-configurator-ios</link>
       <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
     </item>
   </channel>
