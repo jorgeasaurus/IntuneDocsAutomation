@@ -6,8 +6,62 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Tue, 08 Dec 2026 18:01:31 GMT</pubDate>
-    <lastBuildDate>Tue, 08 Dec 2026 18:01:31 GMT</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 23:52:07 GMT</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:52:07 GMT</lastBuildDate>
+    <item>
+      <title>Jamf Managed Device Compliance with Microsoft Entra ID - Microsoft Intune</title>
+      <description>Report Jamf Pro device compliance to Microsoft Entra ID using the Intune partner compliance connector. Get step-by-step setup guidance and troubleshooting tips.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/compliance/jamf-entra-id</link>
+      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Configure Security Baseline Policies in Microsoft Intune - Microsoft Intune</title>
+      <description>Deploy security baselines that establish a default and recommended security postures on Windows devices you manage with Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/configure-baselines</link>
+      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Manually Configure Jamf Pro Integration with Microsoft Intune - Microsoft Intune</title>
+      <description>Manually integrate Jamf Pro with Intune to enforce macOS device compliance. Learn how to register an Entra app, set permissions, and connect both consoles.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/setup-jamf-manually</link>
+      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Use Conditional Access with Microsoft Intune Compliance Policies - Microsoft Intune</title>
+      <description>Combine Conditional Access with Intune compliance policies to define the requirements that users and devices must meet before gaining access to resources.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/overview</link>
+      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Use App-based Conditional Access Policies with Intune - Microsoft Intune</title>
+      <description>Learn about using app-based Conditional Access policies with Microsoft Intune for both enrolled and unenrolled devices.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/app-based-policies</link>
+      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Manage eSIM plans in Microsoft Intune - Microsoft Intune</title>
+      <description>Activate and remove eSIM cellular plans on supported Apple and Android Enterprise devices with Microsoft Intune device actions.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-management/actions/update-cellular-data-plan</link>
+      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Policy Sets - Microsoft Intune</title>
+      <description>Use policy sets to group collections of management objects in Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/fundamentals/policy-sets</link>
+      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Device Actions - Wipe, Lock, Locate, and More - Microsoft Intune</title>
+      <description>Discover how to use Microsoft Intune to remotely manage, wipe, lock, restart, and secure Android, iOS/iPadOS, tvOS, visionOS, macOS, Windows, and ChromeOS devices. Learn about available device actions, prerequisites, and bulk actions for IT admins.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-management/actions/</link>
+      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What's new in Microsoft Intune - Microsoft Intune</title>
+      <description>Find out what's new in Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/whats-new/</link>
+      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
     <item>
       <title>Set up Web Based Device Enrollment - Microsoft Intune</title>
       <description>Web-based device enrollment simplifies BYOD for iOS/iPadOS in Microsoft Intune. Configure JIT registration, create an enrollment profile, and onboard users.</description>
@@ -37,12 +91,6 @@
       <description>Set up JIT registration in Intune for devices enrolling by using a supported Apple device enrollment or user enrollment method.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-just-in-time-registration</link>
       <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>What's new in Microsoft Intune - Microsoft Intune</title>
-      <description>Find out what's new in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/whats-new/</link>
-      <pubDate>Mon, 07 Dec 2026 18:37:00 GMT</pubDate>
     </item>
     <item>
       <title>Microsoft Cloud PKI for Microsoft Intune - Microsoft Intune</title>
@@ -531,12 +579,6 @@
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
-      <title>Configure security baseline policies in Microsoft Intune - Microsoft Intune</title>
-      <description>Deploy security baselines that establish a default and recommended security postures on Windows devices you manage with Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/configure-baselines</link>
-      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Create device platform restrictions - Microsoft Intune</title>
       <description>Restrict personally owned devices, and specific device platforms and OS versions from enrolling in Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/create-platform-restrictions</link>
@@ -565,48 +607,6 @@
       <description>Monitor the status of Microsoft Tunnel Gateway, a VPN server that runs on Linux. Microsoft Tunnel enables your Intune managed cloud-based devices to reach your on-premises infrastructure.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/monitor</link>
       <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Device security - Microsoft Intune</title>
-      <description>Manage device compliance, security baselines, Microsoft Defender integration, VPN tunnels, identity protection, and threat defense with Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-security/</link>
-      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>File and command reference for Microsoft Tunnel Gateway, a VPN solution for Microsoft Intune - Microsoft Intune</title>
-      <description>Find file and command-line references for tools you use to install or manage the Microsoft Tunnel Gateway, a VPN server that runs on Linux.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/ref-file-commands</link>
-      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Monitor security baselines deployed by Microsoft Intune - Microsoft Intune</title>
-      <description>Monitor device and per-setting results of security baselines you deploy with Microsoft Intune, and identify conflicts for devices.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/monitor-baselines</link>
-      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Use Remote Help to Assist Users Authenticated by your Organization - Microsoft Intune</title>
-      <description>With the Remote Help app, provide remote assistance to authenticated users who also run the Remote Help app.</description>
-      <link>https://learn.microsoft.com/en-us/intune/remote-help/</link>
-      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Use SCEP Certificate Profiles with Microsoft Intune - Microsoft Intune</title>
-      <description>Create and assign Simple Certificate Enrollment Protocol (SCEP) certificate profiles with Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/certificates/scep-profiles</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Configure iOS/iPadOS Enterprise SSO App Extension with MDMs - Microsoft Intune</title>
-      <description>Add or create an iOS or iPadOS device configuration profile using the Microsoft Enterprise SSO plug-in app extension.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-enterprise-sso-plugin-ios</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add Corporate Identifiers to Intune - Microsoft Intune</title>
-      <description>Use corporate identifiers in Microsoft Intune to unlock full device management capabilities. Learn how to add IMEI, serial numbers, and Windows device details.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/add-corporate-identifiers</link>
-      <pubDate>Mon, 16 Nov 2026 23:34:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
