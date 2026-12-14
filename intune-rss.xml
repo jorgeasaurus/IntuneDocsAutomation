@@ -6,8 +6,8 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Mon, 14 Dec 2026 06:03:52 GMT</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 06:03:52 GMT</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 11:54:51 GMT</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:54:51 GMT</lastBuildDate>
     <item>
       <title>Types of Certificate That are Supported by Microsoft Intune - Microsoft Intune</title>
       <description>Learn about Microsoft Intunes support for Simple Certificate Enrollment Protocol (SCEP), Public Key Cryptography Standards (PKCS) certificates.</description>
@@ -111,12 +111,6 @@
       <pubDate>Wed, 09 Dec 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
-      <title>Device Actions - Wipe, Lock, Locate, and More - Microsoft Intune</title>
-      <description>Discover how to use Microsoft Intune to remotely manage, wipe, lock, restart, and secure Android, iOS/iPadOS, tvOS, visionOS, macOS, Windows, and ChromeOS devices. Learn about available device actions, prerequisites, and bulk actions for IT admins.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-management/actions/</link>
-      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Jamf Managed Device Compliance with Microsoft Entra ID - Microsoft Intune</title>
       <description>Report Jamf Pro device compliance to Microsoft Entra ID using the Intune partner compliance connector. Get step-by-step setup guidance and troubleshooting tips.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/compliance/jamf-entra-id</link>
@@ -159,16 +153,16 @@
       <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
+      <title>Device Actions - Wipe, Lock, Locate, and More - Microsoft Intune</title>
+      <description>Discover how to use Microsoft Intune to remotely manage, wipe, lock, restart, and secure Android, iOS/iPadOS, tvOS, visionOS, macOS, Windows, and ChromeOS devices. Learn about available device actions, prerequisites, and bulk actions for IT admins.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-management/actions/</link>
+      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
       <title>What's new in Microsoft Intune - Microsoft Intune</title>
       <description>Find out what's new in Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/whats-new/</link>
       <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Set up Just-in-time Registration - Microsoft Intune</title>
-      <description>Set up JIT registration in Intune for devices enrolling by using a supported Apple device enrollment or user enrollment method.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-just-in-time-registration</link>
-      <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
     </item>
     <item>
       <title>Set up Web Based Device Enrollment - Microsoft Intune</title>
@@ -192,6 +186,12 @@
       <title>Require Multifactor Authentication for Intune Device Enrollment - Microsoft Intune</title>
       <description>Intune device enrollment MFA helps verify user identity before devices join your network. Set up a Conditional Access policy in the Intune admin center.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/configure-multifactor-authentication</link>
+      <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Set up Just-in-time Registration - Microsoft Intune</title>
+      <description>Set up JIT registration in Intune for devices enrolling by using a supported Apple device enrollment or user enrollment method.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-just-in-time-registration</link>
       <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
     </item>
     <item>
@@ -429,15 +429,15 @@
       <pubDate>Thu, 26 Nov 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
-      <title>Microsoft Intune Government Service overview - Microsoft Intune</title>
-      <description>Learn more about the Intune government service offerings and features. This article is designed to serve as an overview of the Microsoft Intune offering for government community cloud (GCC) High and United States Department of Defense (DoD) environments.</description>
-      <link>https://learn.microsoft.com/en-us/intune/fundamentals/government-service</link>
-      <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Intune operated by 21Vianet in China - Microsoft Intune</title>
       <description>Review supported, unavailable, and planned features in Microsoft Intune operated by 21Vianet to plan device and app management in China.</description>
       <link>https://learn.microsoft.com/en-us/intune/fundamentals/china</link>
+      <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Intune Government Service overview - Microsoft Intune</title>
+      <description>Learn more about the Intune government service offerings and features. This article is designed to serve as an overview of the Microsoft Intune offering for government community cloud (GCC) High and United States Department of Defense (DoD) environments.</description>
+      <link>https://learn.microsoft.com/en-us/intune/fundamentals/government-service</link>
       <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
     </item>
     <item>
@@ -501,15 +501,15 @@
       <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
-      <title>Tutorial - Walkthrough the Microsoft Intune Admin Center - Microsoft Intune</title>
-      <description>In this tutorial, you tour Microsoft Intune in the Microsoft Intune admin center to better understand how to accomplish tasks.</description>
-      <link>https://learn.microsoft.com/en-us/intune/fundamentals/tutorial-admin-center-walkthrough</link>
-      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Set the Mobile Device Management Authority - Microsoft Intune</title>
       <description>Learn about how to set the mobile device management authority in Microsoft Intune and some key considerations.</description>
       <link>https://learn.microsoft.com/en-us/intune/fundamentals/setup-mdm-authority</link>
+      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial - Walkthrough the Microsoft Intune Admin Center - Microsoft Intune</title>
+      <description>In this tutorial, you tour Microsoft Intune in the Microsoft Intune admin center to better understand how to accomplish tasks.</description>
+      <link>https://learn.microsoft.com/en-us/intune/fundamentals/tutorial-admin-center-walkthrough</link>
       <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
@@ -540,12 +540,6 @@
       <title>Deploy and configure Microsoft Defender for Endpoint on Android - Microsoft Intune</title>
       <description>Learn how to deploy and configure Microsoft Defender for Endpoint on Android devices using Microsoft Intune, including app configuration policies, always-on VPN, and low-touch onboarding.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/deploy-android</link>
-      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>App Protection Policy Settings for Windows - Microsoft Intune</title>
-      <description>This article describes the app protection policy (APP) settings for MAM on Windows.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-windows</link>
       <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
@@ -588,6 +582,12 @@
       <title>Tutorial - Configure Slack to Use Intune for EMM and App Configuration - Microsoft Intune</title>
       <description>In this tutorial you will configure Slack to use Intune for EMM and app configuration.</description>
       <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/tutorial-configure-slack</link>
+      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>App Protection Policy Settings for Windows - Microsoft Intune</title>
+      <description>This article describes the app protection policy (APP) settings for MAM on Windows.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-windows</link>
       <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
