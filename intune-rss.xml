@@ -6,8 +6,56 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Mon, 14 Dec 2026 17:52:09 GMT</pubDate>
-    <lastBuildDate>Mon, 14 Dec 2026 17:52:09 GMT</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 23:22:28 GMT</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:22:28 GMT</lastBuildDate>
+    <item>
+      <title>Plan for Remote Help with Microsoft Intune - Microsoft Intune</title>
+      <description>Learn about the requirements and capabilities of Remote Help with Microsoft Intune on Windows, macOS, and Android Enterprise.</description>
+      <link>https://learn.microsoft.com/en-us/intune/remote-help/plan</link>
+      <pubDate>Mon, 14 Dec 2026 18:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Overview of Apple User Enrollment in Microsoft Intune - Microsoft Intune</title>
+      <description>Utilize Apple User Enrollment to enroll and manage user-owned iOS/iPadOS devices in Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/user-enrollment-methods-ios</link>
+      <pubDate>Mon, 14 Dec 2026 18:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Set up Android Enterprise Work Profile for Corporate Owned Devices - Microsoft Intune</title>
+      <description>Enroll corporate-owned Android devices with a work profile in Intune. Create enrollment profiles, manage tokens, and build dynamic device groups.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-corporate-work-profile</link>
+      <pubDate>Mon, 14 Dec 2026 18:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Automatically Enroll Devices with Samsung Knox Mobile Enrollment - Microsoft Intune</title>
+      <description>Samsung Knox Mobile Enrollment lets you bulk enroll Android devices in Microsoft Intune right out of the box. Learn how to set up your profile and upload devices.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-samsung-knox-mobile</link>
+      <pubDate>Mon, 14 Dec 2026 18:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Shared iOS and iPadOS Devices - Microsoft Intune</title>
+      <description>Shared iPad vs. Shared Device Mode in Microsoft Intune. Compare requirements, supported apps, and policies to pick the best iOS/iPadOS shared device strategy.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/shared-device-solutions-ios</link>
+      <pubDate>Mon, 14 Dec 2026 18:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Create Device Platform Restrictions - Microsoft Intune</title>
+      <description>Restrict personally owned devices, and specific device platforms and OS versions from enrolling in Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/create-platform-restrictions</link>
+      <pubDate>Mon, 14 Dec 2026 18:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What's new in Microsoft Intune - Microsoft Intune</title>
+      <description>Find out what's new in Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/whats-new/</link>
+      <pubDate>Mon, 14 Dec 2026 18:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Deploy Remote Help with Microsoft Intune - Microsoft Intune</title>
+      <description>Follow the steps to deploy Remote Help with Microsoft Intune on Windows, macOS, and Android Enterprise.</description>
+      <link>https://learn.microsoft.com/en-us/intune/remote-help/deploy</link>
+      <pubDate>Mon, 14 Dec 2026 18:35:00 GMT</pubDate>
+    </item>
     <item>
       <title>Types of Certificate That are Supported by Microsoft Intune - Microsoft Intune</title>
       <description>Learn about Microsoft Intunes support for Simple Certificate Enrollment Protocol (SCEP), Public Key Cryptography Standards (PKCS) certificates.</description>
@@ -156,12 +204,6 @@
       <title>Device Actions - Wipe, Lock, Locate, and More - Microsoft Intune</title>
       <description>Discover how to use Microsoft Intune to remotely manage, wipe, lock, restart, and secure Android, iOS/iPadOS, tvOS, visionOS, macOS, Windows, and ChromeOS devices. Learn about available device actions, prerequisites, and bulk actions for IT admins.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-management/actions/</link>
-      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>What's new in Microsoft Intune - Microsoft Intune</title>
-      <description>Find out what's new in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/whats-new/</link>
       <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
@@ -565,48 +607,6 @@
       <description>Use Intune configuration policies with Google Chrome for Android devices.</description>
       <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-chrome-android</link>
       <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add Built-In Apps to Mobile Devices Using Microsoft Intune - Microsoft Intune</title>
-      <description>Learn how you can use Intune to make it easier to install built-in apps mobile devices.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/deployment/add-built-in</link>
-      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Control AI features on Android Enterprise devices - Microsoft Intune</title>
-      <description>Using Microsoft Intune, you can manage and restrict AI usage on Android devices enrolled in Intune. This guide provides lists the steps in Intune to block AI apps, websites, screen-driven experiences, on-device AI services, and OEM-specific AI features. You can manage Microsoft Copilot, Google Gemini, Samsung Galaxy AI, claude.ai, ChatGPT, and more.</description>
-      <link>https://learn.microsoft.com/en-us/intune/solutions/ai/manage-ai-android</link>
-      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tutorial - Configure Slack to Use Intune for EMM and App Configuration - Microsoft Intune</title>
-      <description>In this tutorial you will configure Slack to use Intune for EMM and app configuration.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/tutorial-configure-slack</link>
-      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>App Protection Policy Settings for Windows - Microsoft Intune</title>
-      <description>This article describes the app protection policy (APP) settings for MAM on Windows.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-windows</link>
-      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Manage AOSP Referenced Apps in Microsoft Intune - Microsoft Intune</title>
-      <description>Add AOSP referenced apps by package name in Microsoft Intune. Assign Required or Uninstall intent to unhide or hide device-resident apps.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/manage-referenced-apps-aosp</link>
-      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add Android Store Apps to Microsoft Intune - Microsoft Intune</title>
-      <description>Learn how to add Android store apps from the Google Play store to Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/deployment/add-store-android</link>
-      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Device Enrollment Guide for Microsoft Intune - Microsoft Intune</title>
-      <description>Enroll Android, Android Enterprise, iOS, iPadOS, Linux, macOS, and Windows devices in Intune. Decide which enrollment method to use.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/guide</link>
-      <pubDate>Tue, 17 Nov 2026 18:34:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
