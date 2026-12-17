@@ -6,8 +6,8 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Thu, 17 Dec 2026 05:31:14 GMT</pubDate>
-    <lastBuildDate>Thu, 17 Dec 2026 05:31:14 GMT</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 12:02:02 GMT</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:02:02 GMT</lastBuildDate>
     <item>
       <title>In development - Microsoft Intune</title>
       <description>This article describes Microsoft Intune features that are in development.</description>
@@ -18,6 +18,12 @@
       <title>Expedite Policies for Windows Quality Updates - Microsoft Intune</title>
       <description>Learn how to use expedite policies in Microsoft Intune to quickly deploy a specific Windows security update, bypass deferrals, and monitor installation status across devices.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-expedite-policy</link>
+      <pubDate>Wed, 16 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Intune Data Platform Schema - Microsoft Intune</title>
+      <description>Review the Microsoft Intune data platform schema for device queries and inventory. Discover supported properties and data types to efficiently manage and report on your devices with Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/advanced-analytics/ref-data-platform-schema</link>
       <pubDate>Wed, 16 Dec 2026 23:34:00 GMT</pubDate>
     </item>
     <item>
@@ -60,6 +66,12 @@
       <title>Configure Compliance Policies - Microsoft Intune</title>
       <description>Intune compliance policies help protect organizational data. Learn to plan minimal, enhanced, and advanced device compliance settings for your deployment.</description>
       <link>https://learn.microsoft.com/en-us/intune/fundamentals/deploy-compliance-step-3</link>
+      <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Windows compliance settings in Microsoft Intune - Microsoft Intune</title>
+      <description>See a list of all the settings you can use when setting compliance for your Windows, Windows Holographic, and Surface Hub devices in Microsoft Intune. Check for compliance on the minimum and maximum operating system, set password restrictions and length, check for partner anti-virus (AV) solutions, enable encryption on data storage, and more.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings</link>
       <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
@@ -594,18 +606,6 @@
       <title>Tutorial - Walkthrough the Microsoft Intune Admin Center - Microsoft Intune</title>
       <description>In this tutorial, you tour Microsoft Intune in the Microsoft Intune admin center to better understand how to accomplish tasks.</description>
       <link>https://learn.microsoft.com/en-us/intune/fundamentals/tutorial-admin-center-walkthrough</link>
-      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add and Assign Managed Google Play Apps to Android Enterprise Devices - Microsoft Intune</title>
-      <description>Understand how to synchronize and assign apps to Android Enterprise devices from the Managed Google Play store.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/deployment/add-managed-google-play</link>
-      <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add Apps to Microsoft Intune - Microsoft Intune</title>
-      <description>Learn how to add apps to Microsoft Intune so you can assign apps to users and devices. Intune supports a wide range of app types.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/deployment/</link>
       <pubDate>Tue, 17 Nov 2026 23:35:00 GMT</pubDate>
     </item>
   </channel>
