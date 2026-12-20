@@ -6,8 +6,8 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Sun, 20 Dec 2026 06:02:16 GMT</pubDate>
-    <lastBuildDate>Sun, 20 Dec 2026 06:02:16 GMT</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 11:47:15 GMT</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:47:15 GMT</lastBuildDate>
     <item>
       <title>Use SCEP Certificate Profiles with Microsoft Intune - Microsoft Intune</title>
       <description>Create and assign Simple Certificate Enrollment Protocol (SCEP) certificate profiles with Microsoft Intune.</description>
@@ -24,6 +24,12 @@
       <title>Update Windows BIOS Using Configuration MDM Policy - Microsoft Intune</title>
       <description>Learn more about the BIOS configuration profile that can manage traditional BIOS settings in Microsoft Intune. Create a configuration file with the settings.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-bios-windows</link>
+      <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Audit Changes and Events in Microsoft Intune - Microsoft Intune</title>
+      <description>Intune audit logs record create, update, delete, and assign activities. Learn how to view, filter, and export audit events to track changes in your tenant.</description>
+      <link>https://learn.microsoft.com/en-us/intune/governance/monitor-audit-logs</link>
       <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
@@ -51,15 +57,15 @@
       <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
-      <title>Add Preference File Settings to macOS Devices in Microsoft Intune - Microsoft Intune</title>
-      <description>Use a preference file device configuration profile to change key information in the property list file, and assign it to your macOS devices in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-preference-file-macos</link>
-      <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Migrate Your Imported Group Policy to a Policy in Microsoft Intune - Microsoft Intune</title>
       <description>After you import your Windows group policy objects in Microsoft Intune, use the migrate feature to transfer your GPOs to a Settings Catalog policy.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/migrate-group-policy</link>
+      <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add Preference File Settings to macOS Devices in Microsoft Intune - Microsoft Intune</title>
+      <description>Use a preference file device configuration profile to change key information in the property list file, and assign it to your macOS devices in Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-preference-file-macos</link>
       <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
@@ -72,12 +78,6 @@
       <title>About the Microsoft Intune Tenant Status Page - Microsoft Intune</title>
       <description>The Intune tenant status page displays details about your tenant and the status of connectors and messages for tenants and about the Intune service health.</description>
       <link>https://learn.microsoft.com/en-us/intune/governance/tenant-status</link>
-      <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Audit Changes and Events in Microsoft Intune - Microsoft Intune</title>
-      <description>Intune audit logs record create, update, delete, and assign activities. Learn how to view, filter, and export audit events to track changes in your tenant.</description>
-      <link>https://learn.microsoft.com/en-us/intune/governance/monitor-audit-logs</link>
       <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
@@ -141,15 +141,15 @@
       <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
-      <title>Windows compliance settings in Microsoft Intune - Microsoft Intune</title>
-      <description>See a list of all the settings you can use when setting compliance for your Windows, Windows Holographic, and Surface Hub devices in Microsoft Intune. Check for compliance on the minimum and maximum operating system, set password restrictions and length, check for partner anti-virus (AV) solutions, enable encryption on data storage, and more.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings</link>
-      <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Create a Windows software compliance policy in Microsoft Intune - Microsoft Intune</title>
       <description>Create a Windows software compliance policy in Microsoft Intune to mark devices noncompliant when Intune detects restricted software in inventory.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/compliance/software-compliance-policy-windows</link>
+      <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Windows compliance settings in Microsoft Intune - Microsoft Intune</title>
+      <description>See a list of all the settings you can use when setting compliance for your Windows, Windows Holographic, and Surface Hub devices in Microsoft Intune. Check for compliance on the minimum and maximum operating system, set password restrictions and length, check for partner anti-virus (AV) solutions, enable encryption on data storage, and more.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings</link>
       <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
@@ -243,12 +243,6 @@
       <pubDate>Thu, 10 Dec 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
-      <title>Manage System Settings with Endpoint Privilege Management - Microsoft Intune</title>
-      <description>Use an elevation system settings policy with Endpoint Privilege Management to let standard users change network settings, like IPv4, IPv6, and DNS.</description>
-      <link>https://learn.microsoft.com/en-us/intune/epm/manage-system-settings</link>
-      <pubDate>Thu, 10 Dec 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Security Copilot in Microsoft Intune - Microsoft Intune</title>
       <description>You can use Security Copilot to get information about your Intune data, including devices, apps, policies, and groups managed in Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/copilot/security-copilot</link>
@@ -258,6 +252,12 @@
       <title>ServiceNow Integration with Microsoft Intune - Microsoft Intune</title>
       <description>ServiceNow integration enables help desk staff to use ServiceNow to view incidents and details of the tech issue that an employee faces from the Troubleshooting pane.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-management/tools/setup-servicenow</link>
+      <pubDate>Thu, 10 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Manage System Settings with Endpoint Privilege Management - Microsoft Intune</title>
+      <description>Use an elevation system settings policy with Endpoint Privilege Management to let standard users change network settings, like IPv4, IPv6, and DNS.</description>
+      <link>https://learn.microsoft.com/en-us/intune/epm/manage-system-settings</link>
       <pubDate>Thu, 10 Dec 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
@@ -295,6 +295,12 @@
       <description>Learn about authentication methods for Apple automated device enrollment in Intune include Company Portal and Setup Assistant.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/ref-automated-authentication-methods</link>
       <pubDate>Wed, 09 Dec 2026 18:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Device Actions - Wipe, Lock, Locate, and More - Microsoft Intune</title>
+      <description>Discover how to use Microsoft Intune to remotely manage, wipe, lock, restart, and secure Android, iOS/iPadOS, tvOS, visionOS, macOS, Windows, and ChromeOS devices. Learn about available device actions, prerequisites, and bulk actions for IT admins.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-management/actions/</link>
+      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
       <title>Jamf Managed Device Compliance with Microsoft Entra ID - Microsoft Intune</title>
@@ -336,12 +342,6 @@
       <title>Policy Sets - Microsoft Intune</title>
       <description>Use policy sets to group collections of management objects in Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/fundamentals/policy-sets</link>
-      <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Device Actions - Wipe, Lock, Locate, and More - Microsoft Intune</title>
-      <description>Discover how to use Microsoft Intune to remotely manage, wipe, lock, restart, and secure Android, iOS/iPadOS, tvOS, visionOS, macOS, Windows, and ChromeOS devices. Learn about available device actions, prerequisites, and bulk actions for IT admins.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-management/actions/</link>
       <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
@@ -417,15 +417,15 @@
       <pubDate>Thu, 03 Dec 2026 23:33:00 GMT</pubDate>
     </item>
     <item>
-      <title>Configure the Microsoft Managed Home Screen App - Microsoft Intune</title>
-      <description>Learn how to configure the Microsoft Managed Home Screen app.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-home-screen</link>
-      <pubDate>Thu, 03 Dec 2026 23:33:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Audit CIS Benchmarks with Microsoft Intune - Microsoft Intune</title>
       <description>Create a CIS audit profile in Microsoft Intune, assign it to Windows devices, review per-setting results, and export audit findings.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/security-baselines/cis-audit-baseline</link>
+      <pubDate>Thu, 03 Dec 2026 23:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Configure the Microsoft Managed Home Screen App - Microsoft Intune</title>
+      <description>Learn how to configure the Microsoft Managed Home Screen app.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-home-screen</link>
       <pubDate>Thu, 03 Dec 2026 23:33:00 GMT</pubDate>
     </item>
     <item>
@@ -597,15 +597,15 @@
       <pubDate>Thu, 26 Nov 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
-      <title>Intune operated by 21Vianet in China - Microsoft Intune</title>
-      <description>Review supported, unavailable, and planned features in Microsoft Intune operated by 21Vianet to plan device and app management in China.</description>
-      <link>https://learn.microsoft.com/en-us/intune/fundamentals/china</link>
-      <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Microsoft Intune Government Service overview - Microsoft Intune</title>
       <description>Learn more about the Intune government service offerings and features. This article is designed to serve as an overview of the Microsoft Intune offering for government community cloud (GCC) High and United States Department of Defense (DoD) environments.</description>
       <link>https://learn.microsoft.com/en-us/intune/fundamentals/government-service</link>
+      <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Intune operated by 21Vianet in China - Microsoft Intune</title>
+      <description>Review supported, unavailable, and planned features in Microsoft Intune operated by 21Vianet to plan device and app management in China.</description>
+      <link>https://learn.microsoft.com/en-us/intune/fundamentals/china</link>
       <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
     </item>
   </channel>
