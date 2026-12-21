@@ -6,8 +6,8 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Mon, 21 Dec 2026 06:03:35 GMT</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 06:03:35 GMT</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 11:30:58 GMT</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:30:58 GMT</lastBuildDate>
     <item>
       <title>Use SCEP Certificate Profiles with Microsoft Intune - Microsoft Intune</title>
       <description>Create and assign Simple Certificate Enrollment Protocol (SCEP) certificate profiles with Microsoft Intune.</description>
@@ -24,12 +24,6 @@
       <title>Update Windows BIOS Using Configuration MDM Policy - Microsoft Intune</title>
       <description>Learn more about the BIOS configuration profile that can manage traditional BIOS settings in Microsoft Intune. Create a configuration file with the settings.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-bios-windows</link>
-      <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Audit Changes and Events in Microsoft Intune - Microsoft Intune</title>
-      <description>Intune audit logs record create, update, delete, and assign activities. Learn how to view, filter, and export audit events to track changes in your tenant.</description>
-      <link>https://learn.microsoft.com/en-us/intune/governance/monitor-audit-logs</link>
       <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
@@ -81,6 +75,12 @@
       <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
+      <title>Audit Changes and Events in Microsoft Intune - Microsoft Intune</title>
+      <description>Intune audit logs record create, update, delete, and assign activities. Learn how to view, filter, and export audit events to track changes in your tenant.</description>
+      <link>https://learn.microsoft.com/en-us/intune/governance/monitor-audit-logs</link>
+      <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
+    </item>
+    <item>
       <title>In development - Microsoft Intune</title>
       <description>This article describes Microsoft Intune features that are in development.</description>
       <link>https://learn.microsoft.com/en-us/intune/whats-new/in-development</link>
@@ -108,12 +108,6 @@
       <title>Device compliance policies in Microsoft Intune - Microsoft Intune</title>
       <description>Overview of Microsoft Intune device compliance, including tenant-wide compliance policy settings and device compliance policies.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/compliance/overview</link>
-      <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>What Is App Management in Microsoft Intune? - Microsoft Intune</title>
-      <description>Learn about client app management capabilities by platform for Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/overview</link>
       <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
@@ -150,6 +144,12 @@
       <title>Windows compliance settings in Microsoft Intune - Microsoft Intune</title>
       <description>See a list of all the settings you can use when setting compliance for your Windows, Windows Holographic, and Surface Hub devices in Microsoft Intune. Check for compliance on the minimum and maximum operating system, set password restrictions and length, check for partner anti-virus (AV) solutions, enable encryption on data storage, and more.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings</link>
+      <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What Is App Management in Microsoft Intune? - Microsoft Intune</title>
+      <description>Learn about client app management capabilities by platform for Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/overview</link>
       <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
@@ -597,15 +597,15 @@
       <pubDate>Thu, 26 Nov 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
-      <title>Microsoft Intune Government Service overview - Microsoft Intune</title>
-      <description>Learn more about the Intune government service offerings and features. This article is designed to serve as an overview of the Microsoft Intune offering for government community cloud (GCC) High and United States Department of Defense (DoD) environments.</description>
-      <link>https://learn.microsoft.com/en-us/intune/fundamentals/government-service</link>
-      <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Intune operated by 21Vianet in China - Microsoft Intune</title>
       <description>Review supported, unavailable, and planned features in Microsoft Intune operated by 21Vianet to plan device and app management in China.</description>
       <link>https://learn.microsoft.com/en-us/intune/fundamentals/china</link>
+      <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Intune Government Service overview - Microsoft Intune</title>
+      <description>Learn more about the Intune government service offerings and features. This article is designed to serve as an overview of the Microsoft Intune offering for government community cloud (GCC) High and United States Department of Defense (DoD) environments.</description>
+      <link>https://learn.microsoft.com/en-us/intune/fundamentals/government-service</link>
       <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
     </item>
   </channel>
