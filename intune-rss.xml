@@ -6,8 +6,8 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Tue, 22 Dec 2026 06:02:20 GMT</pubDate>
-    <lastBuildDate>Tue, 22 Dec 2026 06:02:20 GMT</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 12:02:08 GMT</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:02:08 GMT</lastBuildDate>
     <item>
       <title>In development - Microsoft Intune</title>
       <description>This article describes Microsoft Intune features that are in development.</description>
@@ -18,6 +18,12 @@
       <title>Device Action: Collect Diagnostics - Microsoft Intune</title>
       <description>Learn how to collect diagnostics with Microsoft Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-management/actions/collect-diagnostics</link>
+      <pubDate>Mon, 21 Dec 2026 23:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Android settings catalog in Microsoft Intune - Microsoft Intune</title>
+      <description>Review Android settings available in the Microsoft Intune settings catalog, including supported enrollment types, values, defaults, and requirements.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/ref-android-settings</link>
       <pubDate>Mon, 21 Dec 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
@@ -601,12 +607,6 @@
       <description>Learn how to wrap your iOS apps without changing the code of the app itself. Prepare the apps so you can apply mobile app management policies.</description>
       <link>https://learn.microsoft.com/en-us/intune/developer/app-sdk/configure-wrapping-ios</link>
       <pubDate>Thu, 26 Nov 2026 18:33:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Intune operated by 21Vianet in China - Microsoft Intune</title>
-      <description>Review supported, unavailable, and planned features in Microsoft Intune operated by 21Vianet to plan device and app management in China.</description>
-      <link>https://learn.microsoft.com/en-us/intune/fundamentals/china</link>
-      <pubDate>Wed, 25 Nov 2026 23:33:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
