@@ -6,8 +6,104 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Wed, 23 Dec 2026 23:32:05 GMT</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 23:32:05 GMT</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 06:02:26 GMT</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:02:26 GMT</lastBuildDate>
+    <item>
+      <title>Learn about the Microsoft Tunnel VPN solution for Microsoft Intune - Microsoft Intune</title>
+      <description>Explore Microsoft Tunnel for Microsoft Intune, a Linux-hosted VPN gateway that connects iOS/iPadOS and Android Enterprise devices to on-premises resources.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/overview</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Connect Android and iOS apps to Microsoft Tunnel - Microsoft Intune</title>
+      <description>Connect Android and iOS apps to Microsoft Tunnel. Configure VPN and trusted certificate profiles, deploy client apps, and review the connection experience.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-05-simple-clients</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Configure rootless Microsoft Tunnel and IP bans - Microsoft Intune</title>
+      <description>Configure rootless Microsoft Tunnel and IP bans. Review installation requirements, penalty thresholds, and PROXY protocol settings for load-balanced sites.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-09-rootless-ip-ban</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Troubleshoot Microsoft Tunnel connections - Microsoft Intune</title>
+      <description>Troubleshoot Microsoft Tunnel connections by checking Linux host connectivity, validating certificates, and collecting client logs.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-12-troubleshoot</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Plan a highly available Microsoft Tunnel deployment - Microsoft Intune</title>
+      <description>Plan a highly available Microsoft Tunnel deployment. Review load-balancing designs, network requirements, and single-server or Azure deployment sequences.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-03-high-availability</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Create Microsoft Tunnel servers and networks in Azure - Microsoft Intune</title>
+      <description>Create Azure networks and RHEL virtual machines for Microsoft Tunnel. Configure subnets, network interfaces, and inbound rules for a load-balanced deployment.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-06-azure-network</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Collect Microsoft Tunnel logs with Azure Monitor - Microsoft Intune</title>
+      <description>Collect Microsoft Tunnel logs with Azure Monitor. Configure a workspace, data collection rule, and Syslog collection, then query server logs.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-15-azure-monitor</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Plan Microsoft Tunnel servers and certificates - Microsoft Intune</title>
+      <description>Plan Microsoft Tunnel servers and TLS certificates. Choose a Linux host, create and export a certificate, and review requirements for load-balanced sites.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-02-planning-certificates</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Collect and interpret Microsoft Tunnel logs - Microsoft Intune</title>
+      <description>Collect and interpret Microsoft Tunnel logs. Download server logs, review connection and access fields, and locate rootful or rootless systemd journals.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-14-logging</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Plan Microsoft Tunnel architecture and proxies - Microsoft Intune</title>
+      <description>Plan Microsoft Tunnel connectivity for iOS/iPadOS and Android devices. Review gateway components, connection flows, and static or PAC proxy configurations.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-01-architecture-proxies</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Configure Microsoft Tunnel client scenarios - Microsoft Intune</title>
+      <description>Configure Microsoft Tunnel client scenarios for Android and iOS. Review per-app and on-demand VPN behavior, custom settings, and MAM certificate requirements.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-11-client-scenarios</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Install highly available Microsoft Tunnel gateways - Microsoft Intune</title>
+      <description>Install Microsoft Tunnel gateways on Azure RHEL virtual machines. Configure networking, install Podman, register gateways, and set up client access.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-08-advanced-gateway</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Configure Azure Load Balancer for Microsoft Tunnel - Microsoft Intune</title>
+      <description>Configure Azure Load Balancer for Microsoft Tunnel. Create frontend and backend settings, traffic rules, public DNS, and the Intune site configuration.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-07-azure-load-balancer</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Monitor Microsoft Tunnel health with Power Automate - Microsoft Intune</title>
+      <description>Monitor Microsoft Tunnel health with Power Automate. Register an application, query server health with Microsoft Graph, and send Microsoft Teams notifications.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-13-health-alerts</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Deploy a single Microsoft Tunnel server - Microsoft Intune</title>
+      <description>Deploy a single Microsoft Tunnel server on RHEL. Configure DNS, firewall access, an Intune site, and a Linux VM, then install and register the gateway.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-04-single-server</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tutorial: Configure Microsoft Tunnel settings and silent installation - Microsoft Intune</title>
+      <description>Configure advanced Microsoft Tunnel settings with Microsoft Graph. Follow the silent installation and reinstallation examples for Linux gateway servers.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-10-advanced-silent-install</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
     <item>
       <title>Enable MDM automatic enrollment for Windows - Microsoft Intune</title>
       <description>Enable Intune automatic enrollment for Windows devices joining or registering with your Microsoft Entra ID.</description>
@@ -511,102 +607,6 @@
       <description>See the steps to create a Wi-Fi device configuration profile in Microsoft Intune. Create profiles and use these profiles.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wifi</link>
       <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Join Your Cloud-native Endpoints to Microsoft Entra - Microsoft Intune</title>
-      <description>When your endpoints are joined to Microsoft Entra, you can use Windows Autopilot to get devices ready for use. Learn about the benefits to admins and end-users.</description>
-      <link>https://learn.microsoft.com/en-us/intune/solutions/cloud-native-endpoints/entra-join-types</link>
-      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add Custom Settings for Windows Devices in Microsoft Intune - Microsoft Intune</title>
-      <description>Add or create a custom profile to use the OMA-URI settings for devices that run Windows 10 or Windows 11 in Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-custom-settings-windows</link>
-      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Using Windows Virtual Machines with Microsoft Intune - Microsoft Intune</title>
-      <description>This article describes the general guidelines for using Windows virtual machines with Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/solutions/windows-virtual-machines</link>
-      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Set up Microsoft Entra ID - Microsoft Intune</title>
-      <description>Prepare Microsoft Entra ID for your education environment. Learn how to provision users, apply group-based licensing, and customize school branding for Autopilot.</description>
-      <link>https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/setup-entra-id</link>
-      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Configure Applications with Microsoft Intune - Microsoft Intune</title>
-      <description>In this tutorial, learn how to configure applications with Microsoft Intune in preparation for device deployment.</description>
-      <link>https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/configure-apps</link>
-      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Manage Apple Volume-Purchased Apps - Microsoft Intune</title>
-      <description>Learn how to sync apps you bought in volume through Apple Business Manager with Microsoft Intune. Then manage and track these apps on iOS/iPadOS and macOS devices.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-vpp-apple</link>
-      <pubDate>Tue, 01 Dec 2026 18:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Security Copilot in Intune features overview - Microsoft Intune</title>
-      <description>Microsoft Security Copilot in Intune is an AI platform. It can help you create policies, get information about existing policies, and show more details on specific settings, including their impacts on users and devices. You can also use Copilot to troubleshoot device issues and query devices.</description>
-      <link>https://learn.microsoft.com/en-us/intune/copilot/</link>
-      <pubDate>Tue, 01 Dec 2026 18:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Centrally manage Admin Tasks - Microsoft Intune</title>
-      <description>Centrally manage admin tasks in Microsoft Intune. Use the unified Admin tasks view to organize and act on administrative tasks from Endpoint Privilege Management, Microsoft Defender, and Multi Admin Approval.</description>
-      <link>https://learn.microsoft.com/en-us/intune/governance/admin-tasks</link>
-      <pubDate>Tue, 01 Dec 2026 18:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Security Copilot Agents in Intune - Microsoft Intune</title>
-      <description>Discover how Microsoft Security Copilot enhances Microsoft Intune through AI-powered security agents. Learn about available agents and explore their capabilities.</description>
-      <link>https://learn.microsoft.com/en-us/intune/copilot/agents/</link>
-      <pubDate>Tue, 01 Dec 2026 18:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Use Multi Admin Approval in Intune - Microsoft Intune</title>
-      <description>Configure Multi Admin Approval to protect your tenant against the use of compromised administrative accounts in Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/multi-admin-approval</link>
-      <pubDate>Tue, 01 Dec 2026 18:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Vulnerability Remediation Agent Overview and Set Up - Microsoft Intune</title>
-      <description>Learn about the Vulnerability Remediation Agent in Microsoft Intune, its prerequisites, how it works, and how to set it up. The agent uses AI to identify and prioritize vulnerability remediation based on Microsoft Defender Vulnerability Management data.</description>
-      <link>https://learn.microsoft.com/en-us/intune/copilot/agents/vulnerability-remediation-agent</link>
-      <pubDate>Mon, 30 Nov 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add App Configuration Policies for Managed iOS/iPadOS Devices - Microsoft Intune</title>
-      <description>Configure managed iOS/iPadOS apps with Intune app configuration policies. Learn how to use the configuration designer or XML data to customize app behavior.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-ios</link>
-      <pubDate>Mon, 30 Nov 2026 18:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Create and Deploy App Protection Policies - Microsoft Intune</title>
-      <description>Create and assign Microsoft Intune app protection policies for iOS/iPadOS and Android apps. Learn how to secure work data on managed and unmanaged devices.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/create-policy</link>
-      <pubDate>Mon, 30 Nov 2026 18:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Data Protection Framework Using App Protection Policies - Microsoft Intune</title>
-      <description>Learn how app protection policies ensure an organization's data remains safe or contained in a managed app, regardless of whether the device is enrolled.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/data-protection-framework</link>
-      <pubDate>Mon, 30 Nov 2026 18:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>How to Wipe Only Corporate Data From Apps - Microsoft Intune</title>
-      <description>Selectively wipe corporate data from Intune-managed apps while keeping personal data intact. Learn how to create, monitor, and delete wipe requests in Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/wipe-corporate-data</link>
-      <pubDate>Mon, 30 Nov 2026 18:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mobile Application Management for Unenrolled Devices in Microsoft Intune - Microsoft Intune</title>
-      <description>Use mobile application management without enrollment to deploy apps, and protect organization data within the apps.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/protection/mam-without-enrollment</link>
-      <pubDate>Mon, 30 Nov 2026 18:35:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
