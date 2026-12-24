@@ -6,8 +6,8 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Thu, 24 Dec 2026 06:02:26 GMT</pubDate>
-    <lastBuildDate>Thu, 24 Dec 2026 06:02:26 GMT</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 11:58:18 GMT</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:58:18 GMT</lastBuildDate>
     <item>
       <title>Learn about the Microsoft Tunnel VPN solution for Microsoft Intune - Microsoft Intune</title>
       <description>Explore Microsoft Tunnel for Microsoft Intune, a Linux-hosted VPN gateway that connects iOS/iPadOS and Android Enterprise devices to on-premises resources.</description>
@@ -78,6 +78,12 @@
       <title>Tutorial: Install highly available Microsoft Tunnel gateways - Microsoft Intune</title>
       <description>Install Microsoft Tunnel gateways on Azure RHEL virtual machines. Configure networking, install Podman, register gateways, and set up client access.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/tutorial-deployment-08-advanced-gateway</link>
+      <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Tunnel deployment documentation - Microsoft Intune</title>
+      <description>Plan, deploy, and manage Microsoft Tunnel Gateway with tutorials for architecture, certificates, clients, troubleshooting, and monitoring.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-security/microsoft-tunnel/</link>
       <pubDate>Wed, 23 Dec 2026 23:34:00 GMT</pubDate>
     </item>
     <item>
@@ -600,12 +606,6 @@
       <title>Configure Device Configuration Profiles in Microsoft Intune - Microsoft Intune</title>
       <description>Add or configure a device configuration profile in Microsoft Intune. Learn more about applicability rules, and the policy refresh cycle times.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/create-device-profile</link>
-      <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Create a Wi-Fi Profile for Devices in Microsoft Intune - Microsoft Intune</title>
-      <description>See the steps to create a Wi-Fi device configuration profile in Microsoft Intune. Create profiles and use these profiles.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wifi</link>
       <pubDate>Wed, 02 Dec 2026 23:35:00 GMT</pubDate>
     </item>
   </channel>
