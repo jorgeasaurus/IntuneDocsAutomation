@@ -6,8 +6,8 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Sun, 27 Dec 2026 06:02:05 GMT</pubDate>
-    <lastBuildDate>Sun, 27 Dec 2026 06:02:05 GMT</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 11:42:14 GMT</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:42:14 GMT</lastBuildDate>
     <item>
       <title>Learn about the Microsoft Tunnel VPN solution for Microsoft Intune - Microsoft Intune</title>
       <description>Explore Microsoft Tunnel for Microsoft Intune, a Linux-hosted VPN gateway that connects iOS/iPadOS and Android Enterprise devices to on-premises resources.</description>
@@ -165,6 +165,12 @@
       <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
+      <title>Audit Changes and Events in Microsoft Intune - Microsoft Intune</title>
+      <description>Intune audit logs record create, update, delete, and assign activities. Learn how to view, filter, and export audit events to track changes in your tenant.</description>
+      <link>https://learn.microsoft.com/en-us/intune/governance/monitor-audit-logs</link>
+      <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Set up Per-app VPN for iOS/iPadOS Devices in Microsoft Intune - Microsoft Intune</title>
       <description>Set up per-app VPN for iOS/iPadOS devices in Microsoft Intune. Create certificate and VPN profiles, assign apps, and give users seamless access to resources.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-per-app-vpn-ios</link>
@@ -207,12 +213,6 @@
       <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
-      <title>Audit Changes and Events in Microsoft Intune - Microsoft Intune</title>
-      <description>Intune audit logs record create, update, delete, and assign activities. Learn how to view, filter, and export audit events to track changes in your tenant.</description>
-      <link>https://learn.microsoft.com/en-us/intune/governance/monitor-audit-logs</link>
-      <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Expedite Policies for Windows Quality Updates - Microsoft Intune</title>
       <description>Learn how to use expedite policies in Microsoft Intune to quickly deploy a specific Windows security update, bypass deferrals, and monitor installation status across devices.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-expedite-policy</link>
@@ -228,6 +228,12 @@
       <title>Device compliance policies in Microsoft Intune - Microsoft Intune</title>
       <description>Overview of Microsoft Intune device compliance, including tenant-wide compliance policy settings and device compliance policies.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-security/compliance/overview</link>
+      <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What Is App Management in Microsoft Intune? - Microsoft Intune</title>
+      <description>Learn about client app management capabilities by platform for Microsoft Intune.</description>
+      <link>https://learn.microsoft.com/en-us/intune/app-management/overview</link>
       <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
@@ -267,16 +273,16 @@
       <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
     </item>
     <item>
-      <title>What Is App Management in Microsoft Intune? - Microsoft Intune</title>
-      <description>Learn about client app management capabilities by platform for Microsoft Intune.</description>
-      <link>https://learn.microsoft.com/en-us/intune/app-management/overview</link>
-      <pubDate>Wed, 16 Dec 2026 18:34:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Set up Account Driven Apple User Enrollment - Microsoft Intune</title>
       <description>Set up account driven Apple User Enrollment for personal devices enrolling in Microsoft Intune. A user initiates enrollment by signing in to their work account.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-account-driven-user</link>
       <pubDate>Wed, 16 Dec 2026 08:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Deploy Remote Help with Microsoft Intune - Microsoft Intune</title>
+      <description>Follow the steps to deploy Remote Help with Microsoft Intune on Windows, macOS, and Android Enterprise.</description>
+      <link>https://learn.microsoft.com/en-us/intune/remote-help/deploy</link>
+      <pubDate>Mon, 14 Dec 2026 18:35:00 GMT</pubDate>
     </item>
     <item>
       <title>Plan for Remote Help with Microsoft Intune - Microsoft Intune</title>
@@ -312,12 +318,6 @@
       <title>Create Device Platform Restrictions - Microsoft Intune</title>
       <description>Restrict personally owned devices, and specific device platforms and OS versions from enrolling in Intune.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/create-platform-restrictions</link>
-      <pubDate>Mon, 14 Dec 2026 18:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Deploy Remote Help with Microsoft Intune - Microsoft Intune</title>
-      <description>Follow the steps to deploy Remote Help with Microsoft Intune on Windows, macOS, and Android Enterprise.</description>
-      <link>https://learn.microsoft.com/en-us/intune/remote-help/deploy</link>
       <pubDate>Mon, 14 Dec 2026 18:35:00 GMT</pubDate>
     </item>
     <item>
@@ -465,6 +465,12 @@
       <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
+      <title>Set up Just-in-time Registration - Microsoft Intune</title>
+      <description>Set up JIT registration in Intune for devices enrolling by using a supported Apple device enrollment or user enrollment method.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-just-in-time-registration</link>
+      <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Set up Web Based Device Enrollment - Microsoft Intune</title>
       <description>Web-based device enrollment simplifies BYOD for iOS/iPadOS in Microsoft Intune. Configure JIT registration, create an enrollment profile, and onboard users.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-web-based-ios</link>
@@ -486,12 +492,6 @@
       <title>Require Multifactor Authentication for Intune Device Enrollment - Microsoft Intune</title>
       <description>Intune device enrollment MFA helps verify user identity before devices join your network. Set up a Conditional Access policy in the Intune admin center.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/configure-multifactor-authentication</link>
-      <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Set up Just-in-time Registration - Microsoft Intune</title>
-      <description>Set up JIT registration in Intune for devices enrolling by using a supported Apple device enrollment or user enrollment method.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-just-in-time-registration</link>
       <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
     </item>
     <item>
