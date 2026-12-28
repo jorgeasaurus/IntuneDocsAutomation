@@ -6,8 +6,8 @@
     <link>https://learn.microsoft.com</link>
     <language>en-us</language>
     <ttl>60</ttl>
-    <pubDate>Mon, 28 Dec 2026 06:03:41 GMT</pubDate>
-    <lastBuildDate>Mon, 28 Dec 2026 06:03:41 GMT</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 11:59:12 GMT</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:59:12 GMT</lastBuildDate>
     <item>
       <title>Learn about the Microsoft Tunnel VPN solution for Microsoft Intune - Microsoft Intune</title>
       <description>Explore Microsoft Tunnel for Microsoft Intune, a Linux-hosted VPN gateway that connects iOS/iPadOS and Android Enterprise devices to on-premises resources.</description>
@@ -165,12 +165,6 @@
       <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
-      <title>Audit Changes and Events in Microsoft Intune - Microsoft Intune</title>
-      <description>Intune audit logs record create, update, delete, and assign activities. Learn how to view, filter, and export audit events to track changes in your tenant.</description>
-      <link>https://learn.microsoft.com/en-us/intune/governance/monitor-audit-logs</link>
-      <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Set up Per-app VPN for iOS/iPadOS Devices in Microsoft Intune - Microsoft Intune</title>
       <description>Set up per-app VPN for iOS/iPadOS devices in Microsoft Intune. Create certificate and VPN profiles, assign apps, and give users seamless access to resources.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-per-app-vpn-ios</link>
@@ -210,6 +204,12 @@
       <title>About the Microsoft Intune Tenant Status Page - Microsoft Intune</title>
       <description>The Intune tenant status page displays details about your tenant and the status of connectors and messages for tenants and about the Intune service health.</description>
       <link>https://learn.microsoft.com/en-us/intune/governance/tenant-status</link>
+      <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Audit Changes and Events in Microsoft Intune - Microsoft Intune</title>
+      <description>Intune audit logs record create, update, delete, and assign activities. Learn how to view, filter, and export audit events to track changes in your tenant.</description>
+      <link>https://learn.microsoft.com/en-us/intune/governance/monitor-audit-logs</link>
       <pubDate>Fri, 18 Dec 2026 18:33:00 GMT</pubDate>
     </item>
     <item>
@@ -465,12 +465,6 @@
       <pubDate>Tue, 08 Dec 2026 23:35:00 GMT</pubDate>
     </item>
     <item>
-      <title>Set up Just-in-time Registration - Microsoft Intune</title>
-      <description>Set up JIT registration in Intune for devices enrolling by using a supported Apple device enrollment or user enrollment method.</description>
-      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-just-in-time-registration</link>
-      <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Set up Web Based Device Enrollment - Microsoft Intune</title>
       <description>Web-based device enrollment simplifies BYOD for iOS/iPadOS in Microsoft Intune. Configure JIT registration, create an enrollment profile, and onboard users.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-web-based-ios</link>
@@ -492,6 +486,12 @@
       <title>Require Multifactor Authentication for Intune Device Enrollment - Microsoft Intune</title>
       <description>Intune device enrollment MFA helps verify user identity before devices join your network. Set up a Conditional Access policy in the Intune admin center.</description>
       <link>https://learn.microsoft.com/en-us/intune/device-enrollment/configure-multifactor-authentication</link>
+      <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Set up Just-in-time Registration - Microsoft Intune</title>
+      <description>Set up JIT registration in Intune for devices enrolling by using a supported Apple device enrollment or user enrollment method.</description>
+      <link>https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-just-in-time-registration</link>
       <pubDate>Tue, 08 Dec 2026 08:35:00 GMT</pubDate>
     </item>
     <item>
