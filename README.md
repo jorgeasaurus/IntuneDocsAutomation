@@ -26,7 +26,7 @@ An editorial-style dashboard that automatically tracks and displays the latest M
 ### 2. GitHub Pages
 1. Go to **Settings → Pages**
 2. Under **Source**, select "Deploy from a branch"
-3. Choose **main** branch and **/ (root)** folder
+3. Choose **gh-pages** branch and **/ (root)** folder (populated automatically by the workflow with only the static site files)
 4. Click **Save**
 
 ### 3. Actions Permissions
@@ -134,6 +134,6 @@ This project is open source and available under the MIT License.
 ## Links
 
 - [Microsoft Learn — Intune](https://learn.microsoft.com/en-us/intune/)
-- [RSS Feed Source](https://docs.microsoft.com/api/search/rss?locale=en-us&facet=&%24filter=scopes%2Fany%28t%3A+t+eq+%27Intune%27%29)
+- [RSS Feed Source](https://learn.microsoft.com/api/search/rss?locale=en-us&facet=&%24filter=scopes%2Fany%28t%3A+t+eq+%27Intune%27%29)
 - [GitHub Pages](https://pages.github.com/)
 - [GitHub Actions](https://docs.github.com/en/actions)
