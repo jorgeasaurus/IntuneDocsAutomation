@@ -9,7 +9,7 @@ on:
     - cron: '0 */6 * * *'
   workflow_dispatch: # Allow manual triggering
   push:
-    branches: [ main, master ]
+    branches: [ main ]
     paths:
       - '.github/workflows/update-rss.yml'
       - 'index.html'
@@ -29,6 +29,19 @@ jobs:
       contents: write
 
     steps:
+    - name: Verify default branch
+      env:
+        DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      run: |
+        if [ -z "$DEFAULT_BRANCH" ]; then
+          echo "::error::Unable to determine repository default branch."
+          exit 1
+        fi
+        if [ "$GITHUB_REF" != "refs/heads/$DEFAULT_BRANCH" ]; then
+          echo "::error::This workflow only updates and publishes the default branch (refs/heads/$DEFAULT_BRANCH); got $GITHUB_REF."
+          exit 1
+        fi
+
     - name: Checkout repository
       uses: actions/checkout@v7
       with:
@@ -147,7 +160,7 @@ jobs:
         PY
 
     - name: Commit and push changes
-      if: steps.changes.outputs.changed == 'true' && github.ref_type == 'branch'
+      if: steps.changes.outputs.changed == 'true'
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
@@ -168,7 +181,7 @@ jobs:
         cp index.html intune-rss.xml rss-metadata.json _site/
         ls -la _site
 
-        # Deploy whenever gh-pages is missing, behind the checked-out ref (e.g. retrying a prior failed deploy),
+        # Deploy whenever gh-pages is missing, behind the default branch (e.g. retrying a prior failed deploy),
         # or contains unexpected extra files.
         deploy_needed=false
         if git fetch --depth=1 origin gh-pages 2>/dev/null; then
