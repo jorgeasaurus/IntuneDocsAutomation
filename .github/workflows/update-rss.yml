@@ -9,7 +9,7 @@ on:
     - cron: '0 */6 * * *'
   workflow_dispatch: # Allow manual triggering
   push:
-    branches: [ main ]
+    branches: [ main, master ]
     paths:
       - '.github/workflows/update-rss.yml'
       - 'index.html'
