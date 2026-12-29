@@ -32,7 +32,7 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v7
       with:
-        ref: ${{ github.event.repository.default_branch }}
+        ref: ${{ github.ref }}
 
     - name: Download and validate RSS feed
       id: rss_fetch
@@ -147,7 +147,7 @@ jobs:
         PY
 
     - name: Commit and push changes
-      if: steps.changes.outputs.changed == 'true'
+      if: steps.changes.outputs.changed == 'true' && github.ref_type == 'branch'
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
@@ -168,7 +168,7 @@ jobs:
         cp index.html intune-rss.xml rss-metadata.json _site/
         ls -la _site
 
-        # Deploy whenever gh-pages is missing, behind main (e.g. retrying a prior failed deploy),
+        # Deploy whenever gh-pages is missing, behind the checked-out ref (e.g. retrying a prior failed deploy),
         # or contains unexpected extra files.
         deploy_needed=false
         if git fetch --depth=1 origin gh-pages 2>/dev/null; then
