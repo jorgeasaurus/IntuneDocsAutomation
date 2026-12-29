@@ -722,18 +722,6 @@
         .category-section:nth-child(5) { animation-delay: 0.32s; }
         .category-section:nth-child(6) { animation-delay: 0.40s; }
         .category-section:nth-child(7) { animation-delay: 0.48s; }
-
-        /* ── SCROLL REVEAL ── */
-        .reveal-on-scroll {
-            opacity: 0;
-            transform: translateY(12px);
-            transition: opacity 0.5s ease, transform 0.5s ease;
-        }
-
-        .reveal-on-scroll.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
     </style>
 </head>
 <body>
@@ -796,7 +784,7 @@
         <footer class="colophon">
             <div class="colophon-mark">IG</div>
             <div class="colophon-text">
-                Sourced from the <a href="https://docs.microsoft.com/api/search/rss?locale=en-us&facet=&%24filter=scopes%2Fany%28t%3A+t+eq+%27Intune%27%29" target="_blank" rel="noopener">Microsoft Learn RSS Feed</a><br>
+                Sourced from the <a href="https://learn.microsoft.com/api/search/rss?locale=en-us&facet=&%24filter=scopes%2Fany%28t%3A+t+eq+%27Intune%27%29" target="_blank" rel="noopener noreferrer">Microsoft Learn RSS Feed</a><br>
                 Updated via GitHub Actions &middot; <span id="lastUpdated"></span>
             </div>
         </footer>
@@ -817,10 +805,36 @@
             'General Updates': []
         };
 
-        const sectionNumbers = {};
-        let sectionCounter = 1;
-
         let allUpdates = [];
+
+        function escapeHtml(str) {
+            return String(str ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function sanitizeUrl(url) {
+            if (!url) return null;
+            try {
+                const parsed = new URL(url);
+                if (parsed.protocol === 'https:' || parsed.protocol === 'http:') {
+                    return parsed.href;
+                }
+            } catch (_) {
+                // Invalid URL
+            }
+            return null;
+        }
+
+        function categorySlug(category) {
+            return String(category ?? '')
+                .replace(/[^a-z0-9]+/gi, '-')
+                .replace(/^-|-$/g, '')
+                .toLowerCase();
+        }
 
         function categorizeUpdate(title, description) {
             const content = (title + ' ' + description).toLowerCase();
@@ -835,10 +849,6 @@
 
         function parseRSSDate(dateString) { return new Date(dateString); }
 
-        function formatDate(date) {
-            return date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
-        }
-
         function formatDateShort(date) {
             return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).toUpperCase();
         }
@@ -851,14 +861,14 @@
 
         async function fetchRSSMetadata() {
             try {
-                const r = await fetch(RSS_METADATA_FILE);
+                const r = await fetch(RSS_METADATA_FILE, { cache: 'no-store' });
                 if (r.ok) return await r.json();
             } catch (e) { console.log('No metadata file found'); }
             return null;
         }
 
         async function fetchRSSFeed() {
-            const response = await fetch(LOCAL_RSS_FILE);
+            const response = await fetch(LOCAL_RSS_FILE, { cache: 'no-store' });
             if (!response.ok) throw new Error(`Failed to fetch RSS: ${response.status}`);
             const xml = await response.text();
             const doc = new DOMParser().parseFromString(xml, 'text/xml');
@@ -913,7 +923,7 @@
                     <div class="stat-label">Sections</div>
                 </div>
                 <div class="stat-cell">
-                    <div class="stat-number">${latest ? latest.toLocaleDateString('en-US', { month: 'short' }).toUpperCase() : 'N/A'}</div>
+                    <div class="stat-number">${latest ? escapeHtml(latest.toLocaleDateString('en-US', { month: 'short' }).toUpperCase()) : 'N/A'}</div>
                     <div class="stat-label">Latest Edition</div>
                 </div>
             `;
@@ -927,8 +937,8 @@
 
             for (const [category, items] of Object.entries(grouped)) {
                 if (items.length === 0) continue;
-                const id = category.replace(/\s+/g, '-').toLowerCase();
-                html += `<li><a href="#category-${id}">${category}<span class="toc-count">${items.length}</span></a></li>`;
+                const id = categorySlug(category);
+                html += `<li><a href="#category-${id}">${escapeHtml(category)}<span class="toc-count">${items.length}</span></a></li>`;
             }
 
             if (html) {
@@ -939,7 +949,45 @@
             }
         }
 
-        function renderUpdates(updates) {
+        function highlightText(text, query) {
+            const str = String(text ?? '');
+            const trimmed = (query || '').trim();
+            if (!trimmed) return escapeHtml(str);
+            const escapedRegex = trimmed.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            const re = new RegExp(`(${escapedRegex})`, 'gi');
+            return str.split(re).map((part, idx) =>
+                idx % 2 === 1 ? `<mark>${escapeHtml(part)}</mark>` : escapeHtml(part)
+            ).join('');
+        }
+
+        function renderUpdateCard(update, isLead, query) {
+            const desc = update.description.length > 180
+                ? update.description.substring(0, 180) + '…'
+                : update.description;
+
+            const cardClass = isLead ? 'update-card lead-story' : 'update-card';
+            const safeLink = sanitizeUrl(update.link);
+            const escapedLink = safeLink ? escapeHtml(safeLink) : '';
+            const renderedTitle = highlightText(update.title, query);
+            const renderedDesc = highlightText(desc, query);
+            const dateStr = escapeHtml(formatDateShort(update.pubDate));
+
+            const headlineHtml = safeLink
+                ? `<a href="${escapedLink}" target="_blank" rel="noopener noreferrer">${renderedTitle}</a>`
+                : renderedTitle;
+
+            const datelineHtml = safeLink
+                ? `${dateStr} · <a href="${escapedLink}" target="_blank" rel="noopener noreferrer">Read on Microsoft Learn →</a>`
+                : dateStr;
+
+            return `<article class="${cardClass}">
+                        <h3 class="update-headline">${headlineHtml}</h3>
+                        <p class="update-excerpt">${renderedDesc}</p>
+                        <div class="update-dateline">${datelineHtml}</div>
+                    </article>`;
+        }
+
+        function renderUpdates(updates, query = '') {
             const grouped = groupByCategory(updates);
             const contentDiv = document.getElementById('content');
             renderTableOfContents(grouped);
@@ -951,30 +999,20 @@
             for (const [category, items] of Object.entries(grouped)) {
                 if (items.length === 0) continue;
                 sectionIdx++;
-                const catId = category.replace(/\s+/g, '-').toLowerCase();
+                const catId = categorySlug(category);
                 const sectionNum = String(sectionIdx).padStart(2, '0');
 
                 html += `<section class="category-section" id="category-${catId}" style="animation-delay: ${sectionIdx * 0.08}s">`;
                 html += `<div class="section-header">
                     <span class="section-label">§${sectionNum}</span>
-                    <h2 class="section-title">${category}</h2>
+                    <h2 class="section-title">${escapeHtml(category)}</h2>
                 </div>`;
                 html += `<div class="section-rule"></div>`;
                 html += `<div class="updates-grid">`;
 
                 items.forEach((update, i) => {
-                    const desc = update.description.length > 180
-                        ? update.description.substring(0, 180) + '…'
-                        : update.description;
-
                     const isLead = isFirstCategory && i === 0;
-                    const cardClass = isLead ? 'update-card lead-story' : 'update-card';
-
-                    html += `<article class="${cardClass}">
-                        <h3 class="update-headline"><a href="${update.link}" target="_blank" rel="noopener">${update.title}</a></h3>
-                        <p class="update-excerpt">${desc}</p>
-                        <div class="update-dateline">${formatDateShort(update.pubDate)} · <a href="${update.link}" target="_blank" rel="noopener">Read on Microsoft Learn →</a></div>
-                    </article>`;
+                    html += renderUpdateCard(update, isLead, query);
                 });
 
                 html += `</div></section>`;
@@ -987,14 +1025,14 @@
             }
 
             contentDiv.innerHTML = html;
-            initScrollReveal();
         }
 
         function showError(message, isLocalFile = false) {
+            const safeMessage = escapeHtml(message);
             const inner = isLocalFile ? `
                 <div class="error-notice">
                     <h3>Sample Data Mode</h3>
-                    <p>${message}</p>
+                    <p>${safeMessage}</p>
                     <p>This page is powered by a GitHub Actions workflow that fetches the RSS feed automatically.</p>
                     <ul>
                         <li>Push this repository to GitHub</li>
@@ -1005,42 +1043,24 @@
             ` : `
                 <div class="error-notice">
                     <h3>Unable to Load Feed</h3>
-                    <p>${message}</p>
+                    <p>${safeMessage}</p>
                     <p>Please try refreshing or verify the RSS feed is available.</p>
                 </div>
             `;
             document.getElementById('content').innerHTML = inner;
         }
 
-        function initScrollReveal() {
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(e => {
-                    if (e.isIntersecting) {
-                        e.target.classList.add('visible');
-                        observer.unobserve(e.target);
-                    }
-                });
-            }, { threshold: 0.1 });
-
-            document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
-        }
-
-        function highlightText(text, query) {
-            if (!query) return text;
-            const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-            return text.replace(new RegExp(`(${escaped})`, 'gi'), '<mark>$1</mark>');
-        }
-
         function renderFilteredUpdates(query) {
-            const q = query.trim().toLowerCase();
+            const rawQuery = String(query ?? '');
+            const q = rawQuery.trim().toLowerCase();
             const countEl = document.getElementById('searchCount');
             const clearBtn = document.getElementById('searchClear');
 
             if (!q) {
                 countEl.style.display = 'none';
                 clearBtn.style.display = 'none';
-                renderUpdates(allUpdates);
                 renderStats(allUpdates);
+                renderUpdates(allUpdates);
                 return;
             }
 
@@ -1055,61 +1075,19 @@
             countEl.style.display = 'inline';
             countEl.textContent = `${filtered.length} of ${allUpdates.length} dispatches`;
 
+            renderStats(filtered);
+
             if (filtered.length === 0) {
                 document.getElementById('content').innerHTML = `
                     <div class="no-results">
-                        <div class="no-results-title">No matches for "${query}"</div>
+                        <div class="no-results-title">No matches for "${escapeHtml(rawQuery.trim())}"</div>
                         <div class="no-results-text">Try a different keyword or clear the search</div>
                     </div>`;
                 document.getElementById('table-of-contents').style.display = 'none';
                 return;
             }
 
-            renderStats(filtered);
-
-            const grouped = groupByCategory(filtered);
-            const contentDiv = document.getElementById('content');
-            renderTableOfContents(grouped);
-
-            let html = '';
-            let sectionIdx = 0;
-            let isFirstCategory = true;
-
-            for (const [category, items] of Object.entries(grouped)) {
-                if (items.length === 0) continue;
-                sectionIdx++;
-                const catId = category.replace(/\s+/g, '-').toLowerCase();
-                const sectionNum = String(sectionIdx).padStart(2, '0');
-
-                html += `<section class="category-section" id="category-${catId}" style="animation-delay: ${sectionIdx * 0.08}s">`;
-                html += `<div class="section-header">
-                    <span class="section-label">§${sectionNum}</span>
-                    <h2 class="section-title">${category}</h2>
-                </div>`;
-                html += `<div class="section-rule"></div>`;
-                html += `<div class="updates-grid">`;
-
-                items.forEach((update, i) => {
-                    const desc = update.description.length > 180
-                        ? update.description.substring(0, 180) + '…'
-                        : update.description;
-
-                    const isLead = isFirstCategory && i === 0;
-                    const cardClass = isLead ? 'update-card lead-story' : 'update-card';
-
-                    html += `<article class="${cardClass}">
-                        <h3 class="update-headline"><a href="${update.link}" target="_blank" rel="noopener">${highlightText(update.title, query)}</a></h3>
-                        <p class="update-excerpt">${highlightText(desc, query)}</p>
-                        <div class="update-dateline">${formatDateShort(update.pubDate)} · <a href="${update.link}" target="_blank" rel="noopener">Read on Microsoft Learn →</a></div>
-                    </article>`;
-                });
-
-                html += `</div></section>`;
-                isFirstCategory = false;
-            }
-
-            contentDiv.innerHTML = html;
-            initScrollReveal();
+            renderUpdates(filtered, rawQuery);
         }
 
         function clearSearch() {
@@ -1176,9 +1154,11 @@
                 if (updates.length > 0) {
                     allUpdates = updates;
                     document.getElementById('searchBar').style.display = 'block';
-                    renderStats(updates);
-                    renderUpdates(updates);
+                    const currentQuery = document.getElementById('searchInput').value;
+                    renderFilteredUpdates(currentQuery);
                 } else {
+                    allUpdates = [];
+                    document.getElementById('table-of-contents').style.display = 'none';
                     showError('No recent updates found in the RSS feed.', false);
                 }
 
