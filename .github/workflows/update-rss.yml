@@ -32,42 +32,39 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v7
 
-    - name: Download RSS feed
+    - name: Download and validate RSS feed
+      id: rss_fetch
+      if: github.event_name != 'push'
+      continue-on-error: true
       run: |
+        set -euo pipefail
         echo "Downloading Microsoft Intune RSS feed..."
         curl -fsSL --max-time 30 "$RSS_URL" \
           -H "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" \
           -H "Accept: application/rss+xml, application/xml, text/xml" \
-          -o intune-rss.xml
+          -o intune-rss.xml.tmp
 
-        # Verify the file was downloaded and contains XML
-        if [ ! -s "intune-rss.xml" ]; then
-          echo "Error: RSS file was not downloaded or is empty"
+        if [ ! -s "intune-rss.xml.tmp" ]; then
+          echo "::error::RSS file was not downloaded or is empty"
+          rm -f intune-rss.xml.tmp
           exit 1
         fi
 
-        if ! grep -q "<?xml" intune-rss.xml; then
-          echo "Error: Downloaded file does not appear to be XML"
-          head -n 20 intune-rss.xml
+        if ! grep -q "<?xml" intune-rss.xml.tmp; then
+          echo "::error::Downloaded file does not appear to be XML"
+          head -n 20 intune-rss.xml.tmp
+          rm -f intune-rss.xml.tmp
           exit 1
         fi
-
-        echo "RSS feed downloaded successfully"
-        echo "File size: $(wc -c < intune-rss.xml) bytes"
-        echo "Number of items: $(grep -c '<item>' intune-rss.xml || echo '0')"
-
-    - name: Validate RSS content
-      run: |
-        echo "Validating RSS content..."
 
         if command -v xmllint >/dev/null 2>&1; then
-          xmllint --noout intune-rss.xml
+          xmllint --noout intune-rss.xml.tmp
           echo "xmllint validation passed"
         fi
 
         python3 - << 'PY'
         import xml.etree.ElementTree as ET
-        root = ET.parse('intune-rss.xml').getroot()
+        root = ET.parse('intune-rss.xml.tmp').getroot()
         items = root.findall('.//item')
         print(f"Python XML validation passed ({len(items)} items)")
         for item in items[:5]:
@@ -76,8 +73,14 @@ jobs:
             print(f"  - {pub}: {title}")
         PY
 
+        mv intune-rss.xml.tmp intune-rss.xml
+        echo "RSS feed downloaded and validated successfully"
+        echo "File size: $(wc -c < intune-rss.xml) bytes"
+        echo "Number of items: $(grep -c '<item>' intune-rss.xml || echo '0')"
+
     - name: Check for item changes
       id: changes
+      if: github.event_name != 'push' && steps.rss_fetch.outcome == 'success'
       run: |
         if [ ! -f "intune-rss.xml" ]; then
           echo "RSS file not found"
@@ -154,17 +157,49 @@ jobs:
 
         git push
 
-    - name: Stage site files for GitHub Pages
-      if: steps.changes.outputs.changed == 'true' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    - name: Stage site files and check if GitHub Pages deploy is needed
+      id: site
       run: |
+        set -euo pipefail
         rm -rf _site
         mkdir -p _site
         cp index.html intune-rss.xml rss-metadata.json _site/
         ls -la _site
 
+        # Deploy whenever gh-pages is missing, behind main (e.g. retrying a prior failed deploy),
+        # or contains unexpected extra files.
+        deploy_needed=false
+        if git fetch --depth=1 origin gh-pages 2>/dev/null; then
+          published_files=$(git ls-tree --name-only FETCH_HEAD | sort)
+          expected_files=$(printf '%s\n' .nojekyll index.html intune-rss.xml rss-metadata.json | sort)
+          if [ "$published_files" != "$expected_files" ]; then
+            echo "gh-pages file list differs from staged site files; deploy needed"
+            deploy_needed=true
+          else
+            for f in index.html intune-rss.xml rss-metadata.json; do
+              if ! git show "FETCH_HEAD:$f" | cmp -s - "_site/$f"; then
+                echo "gh-pages $f differs from staged _site/$f; deploy needed"
+                deploy_needed=true
+                break
+              fi
+            done
+          fi
+        else
+          echo "gh-pages branch not found on origin; initial deploy needed"
+          deploy_needed=true
+        fi
+
+        echo "deploy_needed=$deploy_needed" >> "$GITHUB_OUTPUT"
+
     - name: Deploy to GitHub Pages
-      if: steps.changes.outputs.changed == 'true' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+      if: steps.site.outputs.deploy_needed == 'true'
       uses: peaceiris/actions-gh-pages@v4
       with:
         github_token: ${{ secrets.GITHUB_TOKEN }}
         publish_dir: ./_site
+
+    - name: Fail job if RSS fetch failed
+      if: github.event_name != 'push' && steps.rss_fetch.outcome == 'failure'
+      run: |
+        echo "::error::RSS feed download or validation failed (see Download and validate RSS feed step above)."
+        exit 1
